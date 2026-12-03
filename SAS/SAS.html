@@ -1,6 +1,6 @@
 <!doctype html><html><head>
 <script src="sas_compat.js"></script>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>SAS Adventure 7.0.5</title><style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>SAS Adventure 7.0.6</title><style>
 *{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#12354b;color:white;font:18px Arial,sans-serif}button,input,select{font:inherit}button{border:0;border-radius:13px;background:#1671ce;color:white;padding:12px 17px;min-height:50px;font-weight:bold;cursor:pointer;touch-action:manipulation;box-shadow:0 3px #0c4788}button:active{transform:translateY(2px);background:#148644;box-shadow:none}.app{position:fixed;inset:0}.toolbar{position:absolute;z-index:8;top:8px;left:8px;display:flex;gap:5px;flex-wrap:wrap}.toolbar button{padding:7px 12px;min-height:42px}.musicToast{position:absolute;z-index:10;top:56px;left:50%;transform:translateX(-50%);padding:9px 16px;border:1px solid #fff;border-radius:12px;background:#07172def;color:#fff;font-weight:bold;box-shadow:0 5px 18px #0008;display:none;white-space:nowrap;max-width:94vw;overflow:hidden;text-overflow:ellipsis}.screen{display:none;position:absolute;inset:0;padding:65px 12px 12px}.screen.on{display:flex;align-items:center;justify-content:center}.home{background:radial-gradient(ellipse at 48% 35%,#34a8b4,#0e3551 75%)}.panel{width:min(900px,96vw);max-height:calc(100vh - 82px);overflow:auto;background:#10283fee;border:2px solid #9ac2de;border-radius:22px;padding:22px;box-shadow:0 15px 44px #0018}.title{text-align:center;font-size:clamp(42px,8vw,74px);margin:8px}.sub{text-align:center;color:#d7edff}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:11px}.grid button{min-height:62px;font-size:20px}.row{display:flex;gap:12px;flex-wrap:wrap;margin:13px 0}.row input,.row select{padding:12px;border-radius:9px}.players{display:flex;gap:10px;flex-wrap:wrap}.saved{padding:12px;background:#30526b;border-radius:12px}.game{background:#72bdda;display:none;position:absolute;inset:0;padding:0}.game.on{display:block}.world{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}.hud{position:absolute;z-index:3;top:62px;right:8px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:70%;background:#0b203bdc;padding:8px;border-radius:13px}.pad{position:absolute;z-index:4;bottom:12px;left:12px;display:grid;grid-template-columns:repeat(3,58px);gap:4px}.pad.right{left:auto;right:12px}.controlTag{position:absolute;z-index:5;bottom:184px;left:13px;background:#10243be8;padding:5px 9px;border-radius:8px;font-size:14px;font-weight:bold}.controlTag.right{left:auto;right:13px}.pad button{height:52px;width:58px;padding:0;font-size:23px;touch-action:none;user-select:none;-webkit-user-select:none}.void{visibility:hidden}.health{position:absolute;z-index:5;top:116px;left:10px;background:#10243be8;border:2px solid #fff;border-radius:12px;padding:8px 12px;font-weight:bold}.health span{color:#ff5264;margin-left:8px}.partner{display:none;position:absolute;z-index:5;top:160px;left:12px;background:#082944e8;border:2px solid #fff;padding:7px 10px;border-radius:10px;font-weight:bold}.partner.right{left:auto;right:12px}#paperBadge{display:none;position:absolute;z-index:6;top:166px;left:50%;transform:translateX(-50%);background:#fff4d8;color:#ad2323;border:3px solid #b32929;border-radius:10px;padding:8px 14px;font-size:24px;font-weight:bold;direction:rtl}#health2{left:auto;right:10px}#splitLine{display:none;position:absolute;z-index:2;top:0;bottom:0;left:50%;width:4px;background:#ffffffcc;box-shadow:0 0 8px #000}.message{position:absolute;z-index:3;bottom:15px;left:50%;transform:translateX(-50%);background:#0b203bdd;border-radius:12px;padding:8px 12px;text-align:center;max-width:85%}.error{display:none;position:fixed;inset:0;background:#101827;z-index:20;align-items:center;justify-content:center;padding:15px}.error.on{display:flex}.error .panel{border-color:#e85959}.hide{display:none!important}.small{font-size:14px;color:#cbddec}@media(max-width:620px){.toolbar button{padding:6px 9px;font-size:15px}.pad{grid-template-columns:repeat(3,48px)}.pad button{width:48px;height:46px}.hud{max-width:80%;font-size:14px}.panel{padding:16px}}
 
 .settingsShade{position:fixed;inset:0;background:#000b;z-index:15;display:none;align-items:center;justify-content:center;padding:12px}.settingsShade.on{display:flex}.settingsPanel{width:min(760px,96vw);max-height:90vh;overflow:auto;background:#10283f;border:2px solid #9ac2de;border-radius:20px;padding:20px}.history{background:radial-gradient(ellipse at 50% 5%,#315776,#0a2036 70%)}.historyPanel{width:min(1100px,96vw);height:min(760px,calc(100vh - 82px));overflow:auto;background:#f1e7cf;color:#172634;border-radius:20px;padding:18px}.historyPanel button{margin:4px}.historyTop{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}.lessonScreen{height:300px;background:linear-gradient(#203d57 0 60%,#735c40 60%);border:8px solid #554b3c;border-radius:10px;color:#fff;padding:16px;overflow:auto}.lessonScreen h2{color:#ffe782}.teacher{float:left;font-size:56px;margin:0 16px 10px 4px}.students{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}.studentSeat{background:#d7c8aa;border-radius:10px;padding:8px 14px}.lessonText{font-size:18px;line-height:1.5}.pdfTextOverlay{position:absolute;z-index:7;left:2%;right:2%;top:10%;bottom:10%;display:none;overflow:auto;background:#f7efd9;color:#172634;border:4px solid #554b3c;border-radius:12px;padding:18px;line-height:1.45;font-size:clamp(16px,2.2vw,24px);white-space:pre-wrap;text-align:left}.pdfTextOverlay.on{display:block}.twoHud{position:absolute;z-index:8;left:0;right:0;top:62px;display:none;pointer-events:none}.twoHud.on{display:flex}.twoHud .side{width:50%;padding:6px;display:flex;flex-wrap:wrap;gap:5px;pointer-events:auto}.twoHud .side.right{justify-content:flex-end}.twoHud button{font-size:13px;padding:7px 9px;min-height:38px}.historyTransition{position:absolute;inset:0;background:#020611;z-index:18;display:none;align-items:center;justify-content:center;text-align:center;font-size:clamp(24px,5vw,55px)}.historyTransition.on{display:flex;animation:warp 2.6s ease-in-out}@keyframes warp{0%,100%{opacity:1;background:#020611}25%{opacity:.15;background:#05030a}50%{opacity:1;background:radial-gradient(circle,#fff,#6b82ff 2px,#050913 8px,#020611 70%)}75%{opacity:.7;background:linear-gradient(90deg,#e44aff,#57d9ff,#fff45f,#ee55ae)}}.forest{background:linear-gradient(#8bd4ed,#a9df91 58%,#417a35);border-radius:12px;padding:20px;color:#13252d;min-height:250px}.joystick{position:absolute;z-index:6;bottom:18px;left:18px;width:144px;height:144px;border:4px solid #fff9;border-radius:50%;background:#10243b88;touch-action:none;display:none}.joystick:after{content:'';position:absolute;width:56px;height:56px;left:40px;top:40px;border-radius:50%;background:#7fd8ff;border:3px solid #fff}.joystick.right{left:auto;right:18px}.joystick.active:after{transform:translate(var(--jx,0),var(--jy,0))}.game.analog #pad1,.game.analog #pad2{display:none}.game.analog .joystick{display:block}.game.analog #joy1{left:12px;right:auto}.game.analog #joy2{left:auto;right:12px}:root{--auto-ui:1}body{font-size:calc(18px * var(--auto-ui))}.toolbar button,.hud button{font-size:calc(16px * var(--auto-ui));min-height:calc(46px * var(--auto-ui))}@media(max-width:800px){:root{--auto-ui:.88}.grid button{font-size:clamp(15px,4vw,19px);min-height:54px}.panel{max-height:calc(100vh - 100px)}}@media(min-width:1500px){:root{--auto-ui:1.08}.panel,.historyPanel{font-size:20px}.grid button{min-height:66px}}
@@ -13,6 +13,7 @@
 #launchIntro button{font-size:clamp(20px,3vw,30px);padding:14px 28px;min-height:52px}
 
 </style><link rel="stylesheet" href="_credits.css"><script src="lesson/egypt/text.js"></script>
+<script src="lesson/english/text.js"></script>
 </head><body><div id="launchIntro" style="position:fixed;inset:0;z-index:99999;background:#000"><canvas id="introCanvas" style="position:absolute;inset:0;width:100%;height:100%"></canvas><img id="introLogo" alt="" style="display:none"><audio id="introAudio" preload="auto"></audio><div id="introHint" style="display:none;position:absolute;left:0;right:0;bottom:14px;text-align:center;color:#9fdcff;font:600 15px Arial;opacity:.8">🔊 Tap anywhere to turn on the intro sound</div><button id="enterGameButton" type="button" style="display:none">ENTER GAME</button></div><div id="app">
 <div class="toolbar"><button data-a="home">🏠 Menu</button><button data-a="games">🎮 Mini-Games</button><button data-a="zoom-">−</button><b id="zoomText">100%</b><button data-a="zoom+">+</button><button id="musicVolume" data-a="musicVolume">🎵 Music 50%</button></div><div id="musicToast" class="musicToast" role="status" aria-live="polite"></div>
 <section id="home" class="screen home on"><button data-a="settings" style="position:absolute;right:12px;top:10px;z-index:10">⚙ Settings</button><div class="panel"><h1 class="title">🏫 SAS</h1><p class="sub">3D school adventure • Windows, touch and keyboard</p><div class="grid"><button data-a="new">New Game</button><button data-a="load">Load Last Save</button><button data-a="players">Players</button><button data-a="games">Mini-Games</button></div><h2>Saved Players</h2><div id="saved" class="players"></div><p id="saveNote" class="sub"></p><a class="sas703SiteLink" href="../index.html">← Back to EyadNintendoAli Page</a></div></section>
@@ -339,7 +340,7 @@ var v213LeaderHP=3,v213LeaderDeadUntil=0,v213DeadWho=0,v213LeaderHitAt=[0,0],v21
 function v213DrawLeader(){if(room!=='class')return;var phase=Date.now()/240;person3(5,-7,[.58,.10,.12,1],phase,[.75,.58,.45,1]);var w=1.15,y=2.15;box(5,y,-7,w,.12,.08,[.14,.08,.08,1]);if(v213LeaderHP>0)box(5-w/2+(w*v213LeaderHP/3)/2,y,-7.06,w*v213LeaderHP/3,.09,.09,[.2,.9,.25,1]);else if(Date.now()>v213LeaderDeadUntil){v213LeaderHP=3;v213LeaderDeadUntil=0;$('message').textContent='The classroom NPC returned.'}}
 function v213AttackLeader(who){who=who===2?2:1;var playerRoom=mode==='two'?(who===2?p2Room:p1Room):room;if(playerRoom!=='class'){  $('message').textContent='Go to the classroom to find the NPC.';return}var ax=who===2?px:x,az=who===2?pz:z;if(Math.hypot(ax-5,az+7)>3.2){$('message').textContent='Move closer to the classroom NPC before attacking.';return}if(v213LeaderHP<=0){$('message').textContent='The NPC is defeated and will return shortly.';return}var now=Date.now();if(now-v213LastPlayerAttack[who-1]<500)return;v213LastPlayerAttack[who-1]=now;v213LeaderHP=Math.max(0,v213LeaderHP-1);v213LeaderDeadUntil=v213LeaderHP===0?now+7000:0;$('message').textContent=v213LeaderHP===0?'NPC defeated. Respawning soon.':'NPC hit. Health: '+v213LeaderHP+' / 3';effect('hit')}
 function v213CombatTick(){var now=Date.now();if(v213DeathAt&&now>=v213DeathAt){ v213DeathAt=0;hp=[3,3];refreshHealth();if(mode==='two'){if(v213DeadWho===2){px=0;pz=3;p2Room='class'}else{x=0;z=3;p1Room='class'}}else{x=0;z=3;room='class'}v213DeadWho=0;var ov=$('v213DeathOverlay');if(ov)ov.style.display='none';$('message').textContent='Respawned in class with full health.'}if(v213LeaderHP<=0)return;for(var p=1;p<=(mode==='two'?2:1);p++){if((mode==='two'?(p===1?p1Room:p2Room):room)!=='class')continue;var ax=p===2?px:x,az=p===2?pz:z;if(Math.hypot(ax-5,az+7)<2.5&&now-v213LeaderHitAt[p-1]>1700){v213LeaderHitAt[p-1]=now;hp[p-1]=Math.max(0,hp[p-1]-1);refreshHealth();$('message').textContent='The NPC hit Player '+p+'. Health: '+hp[p-1];effect('hit');if(hp[p-1]===0&&!v213DeathAt){v213DeathAt=now+2200;v213DeadWho=p;v213ShowDeath(p);$('message').textContent='Player '+p+' was defeated. Respawning in the classroom…'}}}}
-function v213Version(){document.title='SAS Adventure 3D — Version 7.0.5';var intro=document.querySelector('#launchIntro h1');if(intro)intro.textContent='SAS ADVENTURE 7.0.5';}
+function v213Version(){document.title='SAS Adventure 3D — Version 7.0.6';var intro=document.querySelector('#launchIntro h1');if(intro)intro.textContent='SAS ADVENTURE 7.0.6';}
 window.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('creditsScreen')&&$('creditsScreen').classList.contains('on'))closeCredits();if(e.key==='Escape'&&$('customizeShade')&&$('customizeShade').style.display==='block')$('customizeClose').click()});v213Version();setTimeout(v213AddHomeButtons,0);var sas7RemotePlayers=[],sas7OnlineActive=false,sas7Facing=0,sas7MovingUntil=0,sas7Action='',sas7ActionUntil=0,sas7ActionSeq=0,sas7TagNodes=Object.create(null);
 var sas7HomeBase=home;home=function(){try{if(window.SAS7_onlineClose)window.SAS7_onlineClose()}catch(e){}sas7HomeBase()};
 var sas7OriginalAction=action;action=function(a){try{if(window.SAS7_GAME&&window.SAS7_GAME.noteAction)window.SAS7_GAME.noteAction(a)}catch(e){}return sas7OriginalAction(a)};
@@ -347,7 +348,7 @@ var sas7OriginalMove=move;move=function(d){var ox=x,oz=z,opx=px,opz=pz,mi=mode==
 function sas7HexColor(hex){var m=/^#([0-9a-f]{6})$/i.exec(hex||'');if(!m)return [.08,.08,.1,1];var n=parseInt(m[1],16);return[((n>>16)&255)/255,((n>>8)&255)/255,(n&255)/255,1]}
 function sas7ActionLabel(a){var labels={attack:'Attack',p1Attack:'Attack',p2Attack:'Attack',leaderAttack:'Leader attack',p1LeaderAttack:'Leader attack',p2LeaderAttack:'Leader attack',leaderKick:'Kick',spear:'Make spear',p1Spear:'Spear attack',p2Spear:'Spear attack',spearAttack:'Spear attack',learnMagic:'Learning magic',eatFood:'Eat food',kick:'Ball kick',kick2:'Ball kick',shot:'Shot',jump:'Jump',helicopterJump:'Jump',skydive1:'Sky dive',skydive2:'Sky dive',land:'Land',land1:'Land',land2:'Land',forage:'Gathering food',foricte:'Animal finder'};return labels[a]||''}
 function sas7DrawRemotePeers(){if(!sas7OnlineActive||!gl||mode==='menu'||mode==='caught'||mode==='loss')return;var wrap=$('sasOnlineTags');if(!wrap){wrap=document.createElement('div');wrap.id='sasOnlineTags';wrap.className='sasOnlineTags';$('game').appendChild(wrap)}var mvp=mul(proj,viewM),worldRect=$('world').getBoundingClientRect(),wrapRect=wrap.getBoundingClientRect(),w=worldRect.width||$('world').width||window.innerWidth,h=worldRect.height||$('world').height||window.innerHeight,seen=Object.create(null),now=Date.now();for(var i=0;i<sas7RemotePlayers.length;i++){var p=sas7RemotePlayers[i];if(!p||!isFinite(Number(p.x))||!isFinite(Number(p.z)))continue;var sc=p.scene||'school',localScene=mode==='school'?'school':mode;if(sc!==localScene)continue;var color=sas7HexColor(p.shirtColor),tarX=Number(p.x),tarZ=Number(p.z);if(typeof p._rx!=='number'){p._rx=tarX;p._rz=tarZ}p._rx+=(tarX-p._rx)*.32;p._rz+=(tarZ-p._rz)*.32;var walkPhase=Number(p.walk)||0;if(p.moving)walkPhase+=now/110;if(typeof p._actionSeqSeen!=='number'||p._actionSeqSeen!==Number(p.actionSeq||0)){p._actionSeqSeen=Number(p.actionSeq||0);p._actionLocalUntil=now+850}if(sc==='sky')parachuter(p._rx,p._rz,Math.max(1,Number(p.lift)||2),color,walkPhase);else person3(p._rx,p._rz,color,walkPhase,p.gender==='girl'?[.94,.68,.78,1]:[.88,.68,.52,1],Math.max(0,Number(p.lift)||0),Number(p.facing)||0);if((p.action==='attack'||p.action==='p1Attack'||p.action==='p2Attack'||p.action==='leaderAttack'||p.action==='spearAttack'||p.action==='kick'||p.action==='shot')&&Number(p._actionLocalUntil)>now){box(p._rx+.62,1.32+(Number(p.lift)||0),p._rz-.22,.65,.08,.08,[1,.78,.12,1],Number(p.facing)||0)}var id=String(p.id),tag=sas7TagNodes[id];if(!tag){tag=document.createElement('div');tag.className='sasOnlineTag';tag.setAttribute('data-peer-tag',id);wrap.appendChild(tag);sas7TagNodes[id]=tag}seen[id]=1;var v=p.displayName||p.name||'Student',act=Number(p.actionUntil)>now?sas7ActionLabel(p.action):'';tag.textContent=act?v+' • '+act:v;var lift=sc==='sky'?(Number(p.lift)||2)+3:2.25+(Number(p.lift)||0),xv=p._rx,yv=lift,zv=p._rz,cx=mvp[0]*xv+mvp[4]*yv+mvp[8]*zv+mvp[12],cy=mvp[1]*xv+mvp[5]*yv+mvp[9]*zv+mvp[13],cw=mvp[3]*xv+mvp[7]*yv+mvp[11]*zv+mvp[15];if(cw>0){var nx=cx/cw,ny=cy/cw;tag.style.display=(nx>=-1.2&&nx<=1.2&&ny>=-1.2&&ny<=1.2)?'block':'none';tag.style.left=(worldRect.left-wrapRect.left+(nx+1)*.5*w)+'px';tag.style.top=(worldRect.top-wrapRect.top+(1-ny)*.5*h)+'px'}else tag.style.display='none'}for(var key in sas7TagNodes)if(!seen[key]){if(sas7TagNodes[key].parentNode)sas7TagNodes[key].parentNode.removeChild(sas7TagNodes[key]);delete sas7TagNodes[key]}}
-/* SAS Adventure V7.0.5 repair and additions */
+/* SAS Adventure V7.0.6 repair and additions */
 var sas703PunchUntil=[0,0];
 var sas703OriginalPerson3=person3;
 person3=function(px0,pz0,shirt,phase,skin,lift,yaw){
@@ -422,7 +423,7 @@ function sas703Init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',sas703Init);else sas703Init();
 
-/* ===== SAS Adventure V7.0.5 — Bio Lab ===== */
+/* ===== SAS Adventure V7.0.6 — Bio Lab ===== */
 var BIO_WHITE=[.95,.97,1,1],bioOwner=1,bioSavedHud='',bioPrevLesson=2,bioMagicOn=false,bioQuizOn=false;
 var bioProg=null,bioBuf=null,bioTex=null,bioTexPage=-1,bioLoadingPage=-1,bioTexWarned=false;
 function sas704NewBio(){return{water:0,light:0,gShow:.12,waterFx:0,bottle:false,powder:false,sugar:false,balloon:false,gasAt:0,msgInfl:false,msgFly:false,gone:false}}
@@ -661,7 +662,7 @@ drawFrame=function(){
 };
 
 
-/* ===== SAS Adventure V7.0.5 — part A: intro, menu, settings, voice reader, lesson 4, board fix ===== */
+/* ===== SAS Adventure V7.0.6 — part A: intro, menu, settings, voice reader, lesson 4, board fix ===== */
 var S5={voiceURI:'',rate:.92,systemVoice:true,autoNext:false,readAuto:true};
 try{var _s5=JSON.parse(localStorage.getItem('sas705_prefs')||'{}');for(var _k in _s5)S5[_k]=_s5[_k]}catch(e){}
 function s5Save(){try{localStorage.setItem('sas705_prefs',JSON.stringify(S5))}catch(e){}}
@@ -718,7 +719,7 @@ function s5Pad(n,l){n=String(n);while(n.length<l)n='0'+n;return n}
     if(t<.9){c.fillStyle='rgba(255,255,255,'+(.5*(1-t/.9))+')';c.fillRect(0,0,W,H)}
     if(t>1.2&&t<1.6){c.fillStyle='rgba(190,160,255,'+(.35*(1-(t-1.2)/.4))+')';c.fillRect(0,0,W,H)}
     if(t>9.1){c.fillStyle='rgba(0,0,0,'+Math.min(1,(t-9.1)/.9)+')';c.fillRect(0,0,W,H)}
-    c.globalAlpha=.55*Math.min(1,la)*out;c.fillStyle='#bfe9ff';c.font='600 '+Math.max(12,Math.round(base*.045))+'px Arial';c.textAlign='center';c.fillText('SAS ADVENTURE 7.0.5',cx,H*.93);c.globalAlpha=1;
+    c.globalAlpha=.55*Math.min(1,la)*out;c.fillStyle='#bfe9ff';c.font='600 '+Math.max(12,Math.round(base*.045))+'px Arial';c.textAlign='center';c.fillText('SAS ADVENTURE 7.0.6',cx,H*.93);c.globalAlpha=1;
     requestAnimationFrame(frame)}
   requestAnimationFrame(frame);
   setTimeout(finish,10600);
@@ -858,7 +859,7 @@ drawPdfPageTexture=function(){if(historyLesson===9||historyLesson===10)return fa
 
 /* ---------- reading the lesson aloud ---------- */
 function s5ReadNow(){if(!S5.systemVoice&&historyLesson===2)return;var info=s5PageText();if(!info.text)return;var L=historyLesson,pg=historyPage;
-  var ok=s5Speak(info.text,info.lang,function(){if(!S5.readAuto)return;if(historyLesson!==L)return;if(!sas705ReadingContext())return;var c=sas704Count();if(historyPage>=c-1){sas705Msg(L===10?'انتهى الدرس. اضغط على "أسئلة" لتختبر نفسك!':'Lesson finished. Press Questions to test yourself!');return}setTimeout(function(){if(!sas705ReadingContext())return;historyPage++;lessonPage=historyPage;renderLesson();s5ReadNow()},500)},function(){sas705Msg(L===10?'⚠ لا يوجد صوت عربي على جهازك. ثبّت صوتًا عربيًا من إعدادات النظام، أو اختر صوتًا من الإعدادات.':'⚠ No system voice is working. Pick another voice in Settings.')});
+  var ok=s5Speak(info.text,info.lang,function(){if(!S5.readAuto)return;if(historyLesson!==L)return;if(!sas705ReadingContext())return;var c=sas704Count();if(historyPage>=c-1){sas705Msg(L===10?'انتهى الدرس. اضغط على "أسئلة" لتختبر نفسك!':'Lesson finished. Press Questions to test yourself!');return}setTimeout(function(){if(!sas705ReadingContext())return;historyPage++;lessonPage=historyPage;renderLesson();s5ReadNow()},500)},function(){sas705Msg((L===10||L===12||L===13)?'⚠ تعذّر تشغيل الصوت: لا يوجد صوت عربي في جهازك والصوت الأونلاين يحتاج إنترنت. افتح الإعدادات ← الصوت الاحتياطي.':'⚠ No voice could play: this device has no system voice and the online voice needs internet. See Settings → Voice fallback.')});
   if(!ok)sas705Msg(L===10?'⚠ المتصفح لا يدعم القراءة الصوتية.':'⚠ This browser has no system voice.')}
 function sas705ReadingContext(){return(mode==='school'||mode==='two')&&(room==='history'||room==='egy'||p1Room==='history'||p2Room==='history')}
 function sas705Msg(t){var m=$('message');if(m)m.textContent=t}
@@ -882,7 +883,7 @@ action=function(a){
   if(a==='historyLesson4'){historyMissionAction(a);return}
   return s5OldAction(a)};
 
-/* ===== SAS Adventure V7.0.5 — part B: Egypt History class, open worlds (Ancient Egypt + Renaissance Paris) ===== */
+/* ===== SAS Adventure V7.0.6 — part B: Egypt History class, open worlds (Ancient Egypt + Renaissance Paris) ===== */
 var EGY_Q={
 0:[mkQ('ما هو مفهوم الحضارة؟',['ثمرة مجهود الإنسان نتيجة تفاعله مع البيئة لتحسين ظروف حياته','مجرد المباني الضخمة','الحروب والغزوات فقط'],0),mkQ('أين بدأت الحضارات العظمى قديمًا؟',['في مصر والعراق (بلاد ما بين النهرين)','في أمريكا','في أستراليا'],0),mkQ('الحضارة انتقلت إلى اليونان والرومان ثم عادت إلى الشرق على يد…',['الحضارة الإسلامية','الحضارة الصينية','الحضارة الفرعونية'],0)],
 1:[mkQ('على أي مادة مصنوعة من نبات كتب المصريون القدماء؟',['ورق البردي','الجلد فقط','القماش'],0),mkQ('ما اسم الحجر الذي ساعد شامبليون على فك رموز الهيروغليفية؟',['حجر رشيد','حجر الصوان','حجر الأهرام'],0),mkQ('الآثار والنقوش التي تركها القدماء تُعد مصادر…',['أولية','ثانوية'],0)],
@@ -1204,7 +1205,7 @@ function w5DrawWorld(now){
   /* enemies */
   var all=W.enemies.concat(W.chase||[]);
   for(i=0;i<all.length;i++){var e=all[i];if(e.dead)continue;if(w5Dist(e.x,e.z,px0,pz0)>90)continue;var fl=e.flash&&now<e.flash;
-    if(e.t==='croc'){var g=fl?[1,.4,.4,1]:[.25,.42,.2,1];box(e.x,.08,e.z,.55,.22,1.9,g,e.yaw||0);ball3(e.x,.2,e.z-1.9,.4,g);ball3(e.x-.2,.42,e.z-1.9,.07,[1,.9,0,1]);ball3(e.x+.2,.42,e.z-1.9,.07,[1,.9,0,1]);box(e.x,.05,e.z+2.2,.2,.1,.9,g)}
+    if(e.t==='croc'){if(!s6Croc(e,fl)){var g=fl?[1,.4,.4,1]:[.25,.42,.2,1];box(e.x,.08,e.z,.55,.22,1.9,g,e.yaw||0);ball3(e.x,.2,e.z-1.9,.4,g);ball3(e.x-.2,.42,e.z-1.9,.07,[1,.9,0,1]);ball3(e.x+.2,.42,e.z-1.9,.07,[1,.9,0,1]);box(e.x,.05,e.z+2.2,.2,.1,.9,g)}}
     else{var sh=e.t==='soldier'?[.7,.12,.12,1]:[.2,.15,.1,1];person3(e.x,e.z,fl?[1,.5,.5,1]:sh,e.walk||0,[.7,.5,.38,1],0,e.yaw||0);box(e.x+.45,1.2,e.z,.05,.55,.05,[.8,.8,.85,1]);
       if(e.max<90){box(e.x,2.3,e.z,.5*(e.hp/e.max)+.01,.05,.03,[.9,.2,.2,1])}}}
   /* player */
@@ -1262,7 +1263,7 @@ drawFrame=function(){
   try{var hd=$('hud');if(hd){
     if(mode==='school'&&(room==='yard'||room==='class'||room==='hall')&&!hd.querySelector('[data-a="egyClass"]'))hd.insertAdjacentHTML('beforeend',' <button data-a="egyClass">📜 تاريخ مصر</button>');
     if(mode==='two'&&hd.querySelector('[data-a="hall1"]')&&!hd.querySelector('[data-a="egy1"]'))hd.insertAdjacentHTML('beforeend',' <button data-a="egy1">P1 📜 تاريخ مصر</button><button data-a="egy2">P2 📜 تاريخ مصر</button>');
-    if(mode==='school'&&room==='egy'){x=Math.max(-9,Math.min(9,x));z=Math.max(-8,Math.min(4,z));var eb=document.getElementById('egyBanner');if(eb&&eb.style.display==='none'&&!$('w5Q'))egyBanner(true)}
+    if(mode==='school'&&room==='egy'){x=Math.max(-9,Math.min(9,x));z=Math.max(-8,Math.min(4,z));var eb=document.getElementById('egyBanner');if(eb&&eb.style.display==='none'&&!$('w5Q')&&!/\bon\b/.test($('historyQuiz').className))egyBanner(true)}
     if(mode==='two'){if(p1Room==='egy'){x=Math.max(-9,Math.min(9,x));z=Math.max(-8,Math.min(4,z))}if(p2Room==='egy'){px=Math.max(-9,Math.min(9,px));pz=Math.max(-8,Math.min(4,pz))}}
     if(!egyRoomActive()){var b2=document.getElementById('egyBanner');if(b2&&b2.style.display!=='none')b2.style.display='none'}
   }}catch(e){}
@@ -1275,6 +1276,720 @@ var s5OldHome=home;home=function(){try{w5Keys={};w5UiOn(false);egyBanner(false);
 (function(){function kick(){try{if(musicAudio&&musicAudio.paused){var r=musicAudio.play();if(r&&r.catch)r.catch(function(){})}else if(!musicAudio&&!window.__s5Menu0&&mode==='menu'){music(musicTrack||'menu')}}catch(e){}}
 ['pointerdown','mousedown','touchstart','keydown','click'].forEach(function(ev){window.addEventListener(ev,function(){setTimeout(kick,0)},true)});
 setInterval(function(){try{if(window.__s5IntroDone&&!musicAudio&&(mode==='menu'||!mode)&&document.getElementById('home').className.indexOf('on')>=0){musicTrack='';music('menu')}}catch(e){}},2500)})();
+/* ---------- 7.0.6 subject data: English (from the booklet), Arabic + Religion (built-in, no PDF) ---------- */
+var ENG_SECS=[
+{t:'Cover & Overview',p:[1,3]},
+{t:'Grammar: Nouns',p:[4,5]},
+{t:'Grammar: Pronouns',p:[6,10]},
+{t:'Grammar: Adjectives',p:[11,13]},
+{t:'Grammar: Verbs',p:[14,18]},
+{t:'Grammar: Adverbs',p:[19,20]},
+{t:'Grammar: Prepositions',p:[21,22]},
+{t:'Grammar: Conjunctions & Interjections',p:[23,25]},
+{t:'Vocabulary Unit 1: Reading passage',p:[26,28]},
+{t:'Vocabulary Unit 1: The words',p:[29,31]},
+{t:'Vocabulary Unit 1: Exercises',p:[32,36]},
+{t:'Reading: House Taken Over (before reading)',p:[37,39]},
+{t:'Reading: House Taken Over (the story)',p:[40,49]},
+{t:'Writing to Compare: Gothic vs Magical Realism',p:[50,53]},
+{t:'Reading: Revenge of the Geeks',p:[54,59]},
+{t:'Language: Parallel Structure',p:[60,61]},
+{t:'Revenge of the Geeks: Commentary',p:[62,63]},
+{t:'Academic Writing: Informative Essay',p:[64,66]}
+];
+var ENG_Q={
+0:[mkQ('This booklet is for which grade and term?',['Grade 10, first trimester','Grade 5, second term','Grade 12, final exam'],0),mkQ('Which three areas does the booklet cover?',['Grammar, vocabulary and reading/writing','Only math','Only science'],0)],
+1:[mkQ('A noun names…',['a person, a place, a thing, or an idea','only an action','only a describing word'],0),mkQ('Which word is a PROPER noun?',['Memphis','city','car'],0),mkQ('Which noun is ABSTRACT?',['bravery','mountain','computer'],0),mkQ('Which is a COLLECTIVE noun?',['committee','firehouse','seafood'],0),mkQ('"Brother-in-law" is a…',['compound noun','collective noun','pronoun'],0)],
+2:[mkQ('A pronoun…',['takes the place of a noun or pronoun','describes a noun','joins two sentences'],0),mkQ('The word a pronoun stands for is called its…',['antecedent','adverb','preposition'],0),mkQ('"She bought herself a new dress." Herself is a…',['reflexive pronoun','intensive pronoun','proper noun'],0),mkQ('"They worked the puzzle themselves." Themselves is an…',['intensive pronoun','reflexive pronoun','article'],0),mkQ('Which is a first-person personal pronoun?',['I','you','they'],0)],
+3:[mkQ('An adjective modifies…',['a noun or a pronoun','a verb only','a preposition'],0),mkQ('Which words are articles?',['a, an, the','this, that','is, are'],0),mkQ('An adjective can tell…',['what kind, which one, how many, how much','only where','only when'],0),mkQ('In "How cloudy and dark the sky looks!" the adjectives are…',['cloudy and dark','how and sky','looks and the'],0)],
+4:[mkQ('A verb expresses…',['an action or a state of being','a person or place','only a description'],0),mkQ('In "We should have been late" the helping verbs are…',['should and have','been and late','we and should'],0),mkQ('A verb phrase has…',['one main verb and one or more helping verbs','only nouns','only adjectives'],0),mkQ('Which is a helping verb?',['must','table','quickly'],0),mkQ('In "Didn\'t the law double the size?" the word n\'t is…',['an adverb, not part of the verb phrase','a helping verb','a noun'],0)],
+5:[mkQ('An adverb modifies…',['a verb, an adjective, or another adverb','only a noun','only a pronoun'],0),mkQ('Adverbs tell…',['how, when, where, or to what extent','who or what','which one only'],0),mkQ('In "The dog barked quite loudly", quite modifies…',['loudly','dog','barked'],0),mkQ('Which word is an adverb?',['carefully','careful','care'],0)],
+6:[mkQ('A preposition shows the relationship of a noun or pronoun to…',['another word in the sentence','the end of the book','a verb tense'],0),mkQ('Which is a preposition?',['underneath','happily','and'],0),mkQ('"Instead of" is a…',['compound preposition','conjunction','interjection'],0),mkQ('A preposition + its object + modifiers form a…',['prepositional phrase','verb phrase','noun clause'],0)],
+7:[mkQ('Conjunctions…',['join words or word groups','express strong emotion','name a place'],0),mkQ('Which are coordinating conjunctions?',['and, but, or, so, yet','both…and','wow, hooray'],0),mkQ('"Neither Yoko nor Evan had read the book." Neither…nor is a…',['correlative conjunction','interjection','adverb'],0),mkQ('An interjection expresses…',['emotion','a place','a time'],0),mkQ('Which is an interjection?',['Hooray!','quickly','under'],0)],
+8:[mkQ('What is the passage "I\'ll Wait for the Movie" about?',['Comparing books and their movie versions','A cooking contest','A football match'],0),mkQ('Why can readers be disappointed by a movie?',['It may cut or change scenes they imagined','Movies are always too short to watch','Books have no pictures'],0)],
+9:[mkQ('Admonish means…',['to caution or scold mildly','to praise loudly','to carry heavily'],0),mkQ('A brigand is…',['a bandit or outlaw','a teacher','a plant'],0),mkQ('Circumspect means…',['careful and cautious','rash and reckless','very noisy'],0),mkQ('To commandeer is to…',['seize for official or military use','give away','paint'],0),mkQ('Cumbersome means…',['clumsy, hard to handle','light and easy','very quick'],0),mkQ('A deadlock is…',['a standstill between two equal forces','a strong door lock','a fast race'],0),mkQ('Debris means…',['scattered fragments, wreckage','fresh water','a type of music'],0),mkQ('A dilemma is…',['a difficult or perplexing situation','a happy ending','a big meal'],0),mkQ('To efface is to…',['wipe out','decorate','run away'],0),mkQ('Opinionated means…',['stubborn in holding one\'s own ideas','open-minded','sleepy'],0)],
+10:[mkQ('Perennial means…',['lasting a long time, persistent','brief, fleeting','very small'],0),mkQ('To predispose is to…',['incline to beforehand','cure','forget'],0),mkQ('To relinquish is to…',['let go, give up','hold on to','build'],0),mkQ('To salvage is to…',['save from fire or shipwreck','destroy completely','buy'],0),mkQ('Spasmodic means…',['sudden and brief, fitful','steady and continuous','very heavy'],0),mkQ('Spurious means…',['not genuine, not valid','very true','very large'],0),mkQ('Which is an antonym of "cumbersome"?',['manageable','heavy','ponderous'],0),mkQ('Which is a synonym of "dilemma"?',['predicament','cinch','accord'],0)],
+11:[mkQ('Who wrote "House Taken Over"?',['Julio Cortázar','Edgar Allan Poe','Alexandra Robbins'],0),mkQ('Where did Cortázar live when he wrote the story (1946)?',['Buenos Aires, Argentina','Paris, France','Cairo, Egypt'],0),mkQ('"House Taken Over" belongs to which style?',['Magical Realism','Gothic horror only','Science fiction'],0),mkQ('Which of these is NOT one of the concept vocabulary words?',['pariah','unvoiced','vestibule'],0)],
+12:[mkQ('Who lives in the house in the story?',['A brother and his sister, Irene','A whole big family','A teacher and students'],0),mkQ('What does Irene spend her time doing?',['Knitting','Painting','Swimming'],0),mkQ('What happens to the house?',['Unseen presences take it over, room by room','It floods','It burns down'],0),mkQ('What do the narrator and Irene do at the end?',['They leave and lock the door','They fight the intruders','They call the police'],0),mkQ('What does the narrator do with the key?',['Tosses it down the sewer','Keeps it in his pocket','Gives it to a neighbor'],0),mkQ('What time was it when they left the house?',['11 p.m.','6 a.m.','Noon'],0)],
+13:[mkQ('The Fall of the House of Usher is an example of…',['Gothic style','Magical Realism','Comedy'],0),mkQ('The assignment asks you to write…',['an explanatory compare-and-contrast essay','a poem','a news report'],0),mkQ('Which is required in the essay?',['Definitions of both genres','A recipe','A map'],0),mkQ('Compare and contrast means…',['show similarities and differences','only list differences','retell one story'],0)],
+14:[mkQ('Who wrote "Revenge of the Geeks"?',['Alexandra Robbins','Julio Cortázar','Edgar Allan Poe'],0),mkQ('What kind of text is "Revenge of the Geeks"?',['Argumentative nonfiction','A short story','A poem'],0),mkQ('The word "geek" first appeared as "gecke" in the works of…',['Shakespeare','Dickens','Hemingway'],0),mkQ('In the 1970s "geek" came to mean…',['an overly eager student, especially about computers','a famous athlete','a teacher'],0),mkQ('Which is one of the concept vocabulary words?',['pariah','vestibule','muffled'],0),mkQ('Using context clues means…',['using nearby words to work out a meaning','looking only in a dictionary','guessing randomly'],0)],
+15:[mkQ('Parallel structure is…',['using similar grammatical forms for ideas of equal importance','mixing different forms','using only long sentences'],0),mkQ('Which sentence is parallel?',['Planning, drafting, and revising are three steps','Planning, drafting, and to revise are three steps','Plan, drafting, and revision are steps'],0),mkQ('What does parallelism create?',['Rhythm and balance','Confusion','Silence'],0),mkQ('The speaking assignment asks you to create…',['a multimedia presentation','a math test','a song'],0)],
+16:[mkQ('The main message of the text is…',['being different is a strength in adulthood','everyone should look alike','popularity is the only goal'],0),mkQ('According to the commentary, students who don\'t fit in…',['simply have a different social style','are failures','must change completely'],0),mkQ('What should adults tell teenagers before graduation?',['Being different is a strength, not a weakness','Never speak up','Avoid school'],0),mkQ('The genre of the text is…',['argumentative nonfiction','fantasy','mystery'],0)],
+17:[mkQ('An informative essay…',['gives facts and teaches the reader about a topic','tells a made-up story','only gives opinions'],0),mkQ('What follows the hook in an introduction?',['Background information','The conclusion','The title page'],0),mkQ('Where is the thesis statement usually placed?',['At the end of the introduction','In the middle of the body','After the conclusion'],0),mkQ('The body paragraphs provide…',['details, facts, explanations and evidence','only the title','only the hook'],0),mkQ('The goal of an informative essay is to…',['educate and inform clearly and objectively','persuade at any cost','entertain only'],0)]
+};
+function engPageNo(secIdx,i){var s=ENG_SECS[secIdx],n=s.p[1]-s.p[0]+1;return s.p[0]+((i%n)+n)%n}
+
+/* Arabic (first secondary) — built-in notes, NO PDF */
+var ARA_SECS=[
+{t:'المبتدأ والخبر',s:['المبتدأ اسم مرفوع نبدأ به الجملة الاسمية، والخبر هو الجزء الذي يتم به المعنى. مثال: العلمُ نورٌ. العلم مبتدأ مرفوع، ونور خبر مرفوع.','يكون الخبر مفردًا مثل: الطالبُ مجتهدٌ، أو جملة مثل: الطالبُ يكتبُ الدرسَ، أو شبه جملة مثل: الكتابُ على المكتبِ.','قد يُحذف المبتدأ أو الخبر إذا دلّ عليه الكلام، وقد يتقدم الخبر على المبتدأ وجوبًا إذا كان المبتدأ نكرة والخبر شبه جملة، مثل: في الدارِ رجلٌ.'],q:[mkQ('الجملة الاسمية تبدأ بـ…',['المبتدأ','الفعل','حرف الجر'],0),mkQ('في جملة (العلمُ نورٌ) كلمة «نورٌ» تعرب…',['خبرًا مرفوعًا','فاعلًا','مفعولًا به'],0),mkQ('في جملة (الكتابُ على المكتبِ) الخبر…',['شبه جملة','جملة فعلية','مفرد'],0),mkQ('علامة رفع المبتدأ والخبر المفردين…',['الضمة','الفتحة','الكسرة'],0)]},
+{t:'الفاعل ونائب الفاعل',s:['الفاعل اسم مرفوع يدل على من قام بالفعل، ويأتي بعد فعل مبني للمعلوم. مثال: كتبَ الطالبُ الدرسَ. الطالبُ فاعل مرفوع.','نائب الفاعل يحل محل الفاعل عند حذفه، ويكون الفعل مبنيًا للمجهول. مثال: كُتِبَ الدرسُ. الدرسُ نائب فاعل مرفوع.','عند بناء الفعل للمجهول يُضم أوله ويُكسر ما قبل آخره في الماضي، ويُضم أوله ويُفتح ما قبل آخره في المضارع.'],q:[mkQ('الفاعل يكون دائمًا…',['مرفوعًا','منصوبًا','مجرورًا'],0),mkQ('في جملة (كُتِبَ الدرسُ) كلمة «الدرس» تعرب…',['نائب فاعل','فاعلًا','مفعولًا به'],0),mkQ('الفعل المبني للمجهول يُضم…',['أوله','آخره فقط','أوسطه فقط'],0),mkQ('الفاعل في (نجحَ الطالبُ) هو…',['الطالب','نجح','لا يوجد'],0)]},
+{t:'المثنى وجمع المذكر السالم والأسماء الخمسة',s:['المثنى يدل على اثنين، ويُرفع بالألف مثل: جاءَ الطالبانِ، ويُنصب ويُجر بالياء مثل: رأيتُ الطالبينِ.','جمع المذكر السالم يُرفع بالواو مثل: جاءَ المعلمونَ، ويُنصب ويُجر بالياء مثل: رأيتُ المعلمينَ.','الأسماء الخمسة هي: أبو، أخو، حمو، فو، ذو. ترفع بالواو وتنصب بالألف وتجر بالياء، بشرط أن تضاف إلى غير ياء المتكلم.'],q:[mkQ('علامة رفع المثنى…',['الألف','الواو','الياء'],0),mkQ('علامة رفع جمع المذكر السالم…',['الواو','الألف','الضمة فقط'],0),mkQ('من الأسماء الخمسة…',['أبو','كتاب','قلم'],0),mkQ('الأسماء الخمسة تنصب بـ…',['الألف','الواو','السكون'],0)]},
+{t:'البلاغة: التشبيه',s:['التشبيه هو عقد مقارنة بين شيئين اشتركا في صفة. وأركانه أربعة: المشبّه، والمشبّه به، وأداة التشبيه، ووجه الشبه.','مثال: العلمُ كالنورِ في الهداية. العلم مشبه، والنور مشبه به، والكاف أداة التشبيه، والهداية وجه الشبه.','إذا حُذفت الأداة ووجه الشبه سُمّي التشبيه بليغًا، مثل: العلمُ نورٌ.'],q:[mkQ('أركان التشبيه كم ركنًا؟',['أربعة','اثنان','ستة'],0),mkQ('في (العلمُ كالنورِ) أداة التشبيه هي…',['الكاف','العلم','النور'],0),mkQ('التشبيه الذي تحذف منه الأداة ووجه الشبه يسمى…',['التشبيه البليغ','التشبيه التام','الاستعارة'],0),mkQ('المشبه به في (الجندي كالأسد) هو…',['الأسد','الجندي','الكاف'],0)]},
+{t:'البلاغة: الاستعارة والكناية',s:['الاستعارة تشبيه حُذف أحد طرفيه. فإن حُذف المشبه به وبقي ما يدل عليه فهي استعارة مكنية، مثل: ضحكتِ الأرضُ بالأزهارِ.','وإن حُذف المشبه وذُكر المشبه به فهي استعارة تصريحية، مثل: رأيتُ أسدًا يخطب في الناس.','الكناية لفظ أُطلق وأُريد به لازم معناه مع جواز إرادة المعنى الأصلي، مثل: فلانٌ كثيرُ الرمادِ، أي كريم.'],q:[mkQ('الاستعارة هي تشبيه حُذف أحد…',['طرفيه','أدواته','أمثلته'],0),mkQ('عبارة (ضحكتِ الأرضُ) استعارة…',['مكنية','تصريحية','لا استعارة فيها'],0),mkQ('عبارة (كثيرُ الرمادِ) كناية عن…',['الكرم','الفقر','الغضب'],0),mkQ('الكناية تجوز فيها إرادة…',['المعنى الأصلي','المعنى المجازي فقط','لا شيء'],0)]},
+{t:'الأدب: العصر الجاهلي',s:['العصر الجاهلي هو العصر الذي سبق الإسلام بنحو مئة وخمسين عامًا. اشتهر فيه الشعر، وكان ديوان العرب.','من أشهر شعرائه امرؤ القيس وزهير بن أبي سلمى وعنترة بن شداد وطرفة بن العبد. وكانت أسواق العرب مثل سوق عكاظ يلتقي فيها الشعراء.','المعلقات قصائد طويلة اشتهرت في هذا العصر، وسميت بذلك لأنها كانت مكتوبة ومعلقة لدى الناس لجودتها، ومن أشهرها معلقة امرئ القيس.'],q:[mkQ('ديوان العرب في الجاهلية كان…',['الشعر','المسرح','الصحافة'],0),mkQ('من شعراء المعلقات…',['امرؤ القيس','أحمد شوقي','نجيب محفوظ'],0),mkQ('اشتهر في الجاهلية سوق…',['عكاظ','الأزهر','القاهرة'],0),mkQ('المعلقات هي…',['قصائد طويلة مشهورة','روايات حديثة','مقالات صحفية'],0)]},
+{t:'الإملاء: الهمزات والتاء المربوطة والمفتوحة',s:['تُكتب همزة القطع في أول الكلمة على الألف مثل: أَخذ، إِنسان. وتُحذف همزة الوصل نطقًا في الدرج مثل: اسم، ابن، استخدام.','التاء المربوطة تُنطق هاءً عند الوقف وتكون في آخر الأسماء المفردة المؤنثة مثل: مدرسة، شجرة. أما التاء المفتوحة فتبقى تاءً مثل: بيت، وقت، أخوات.','تُكتب الهمزة المتوسطة بحسب الحركات: الأقوى الكسرة ثم الضمة ثم الفتحة ثم السكون.'],q:[mkQ('كلمة «مدرسة» آخرها تاء…',['مربوطة','مفتوحة','لا تاء فيها'],0),mkQ('كلمة «بيت» آخرها تاء…',['مفتوحة','مربوطة','هاء'],0),mkQ('همزة «اسم» همزة…',['وصل','قطع','متوسطة'],0),mkQ('أقوى الحركات في كتابة الهمزة المتوسطة…',['الكسرة','الفتحة','السكون'],0)]}
+];
+
+/* Religion (first secondary): Islamic track + Christian track — built-in notes, NO PDF */
+var REL_I=[
+{t:'أركان الإسلام والإيمان',s:['أركان الإسلام خمسة: الشهادتان، وإقامة الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت لمن استطاع إليه سبيلًا.','وأركان الإيمان ستة: الإيمان بالله، وملائكته، وكتبه، ورسله، واليوم الآخر، والقدر خيره وشره.'],q:[mkQ('كم عدد أركان الإسلام؟',['خمسة','أربعة','ستة'],0),mkQ('كم عدد أركان الإيمان؟',['ستة','خمسة','سبعة'],0),mkQ('الركن الأول من أركان الإسلام…',['الشهادتان','الصلاة','الحج'],0),mkQ('من أركان الإيمان…',['الإيمان باليوم الآخر','زيارة المسجد فقط','قراءة الشعر'],0)]},
+{t:'القرآن الكريم وفضل تلاوته',s:['القرآن الكريم كلام الله المنزل على نبيه محمد صلى الله عليه وسلم، المتعبد بتلاوته، وهو دستور المسلمين.','يتكون القرآن من مئة وأربع عشرة سورة، أولها الفاتحة وآخرها الناس. وقد وعد الله بحفظه، قال تعالى: إنا نحن نزلنا الذكر وإنا له لحافظون.','من آداب التلاوة الطهارة، واستقبال القبلة، وحسن الاستماع، والتدبر في المعنى.'],q:[mkQ('كم عدد سور القرآن الكريم؟',['114','110','120'],0),mkQ('أول سورة في المصحف…',['الفاتحة','البقرة','الناس'],0),mkQ('آخر سورة في المصحف…',['الناس','الإخلاص','الفلق'],0),mkQ('من آداب التلاوة…',['التدبر وحسن الاستماع','الكلام أثناء القراءة','الاستعجال'],0)]},
+{t:'الصلاة وأحكامها',s:['الصلاة عماد الدين، وهي خمس صلوات في اليوم والليلة: الفجر والظهر والعصر والمغرب والعشاء.','يشترط لصحة الصلاة الطهارة، وستر العورة، واستقبال القبلة، ودخول الوقت.','عدد ركعات الفجر ركعتان، والظهر أربع، والعصر أربع، والمغرب ثلاث، والعشاء أربع.'],q:[mkQ('كم صلاة مفروضة في اليوم والليلة؟',['خمس','ثلاث','سبع'],0),mkQ('عدد ركعات صلاة المغرب…',['ثلاث','اثنتان','أربع'],0),mkQ('عدد ركعات صلاة الفجر…',['ركعتان','ثلاث','أربع'],0),mkQ('من شروط الصلاة…',['استقبال القبلة','الأكل','النوم'],0)]},
+{t:'الأخلاق: الصدق والأمانة',s:['الصدق من أعظم الأخلاق، قال النبي صلى الله عليه وسلم: عليكم بالصدق فإن الصدق يهدي إلى البر.','الأمانة أداء الحقوق إلى أهلها وحفظ ما استُودع الإنسان. وقد لُقّب النبي صلى الله عليه وسلم قبل البعثة بالصادق الأمين.','ومن علامات المنافق: إذا حدّث كذب، وإذا وعد أخلف، وإذا اؤتمن خان.'],q:[mkQ('لُقّب النبي قبل البعثة بـ…',['الصادق الأمين','الفاروق','ذي النورين'],0),mkQ('الصدق يهدي إلى…',['البر','الغضب','الكسل'],0),mkQ('من علامات المنافق…',['إذا حدّث كذب','إذا صدق','إذا أحسن'],0),mkQ('الأمانة معناها…',['أداء الحقوق وحفظ ما استُودع','أخذ ما ليس لك','إخفاء الحقيقة'],0)]},
+{t:'السيرة: الهجرة النبوية',s:['هاجر النبي صلى الله عليه وسلم من مكة المكرمة إلى المدينة المنورة، ومعه صاحبه أبو بكر الصديق رضي الله عنه.','اختبآ في غار ثور ثلاث ليال، ثم استقبله أهل المدينة بفرح وبدأ بناء المسجد النبوي، وآخى بين المهاجرين والأنصار.','بدأ التقويم الهجري من هذه الهجرة، وهي حدث غيّر مسار التاريخ.'],q:[mkQ('هاجر النبي من مكة إلى…',['المدينة المنورة','القدس','دمشق'],0),mkQ('رفيقه في الهجرة…',['أبو بكر الصديق','عمر بن الخطاب','علي بن أبي طالب'],0),mkQ('اختبآ في غار…',['ثور','حراء','أحد'],0),mkQ('آخى النبي بين…',['المهاجرين والأنصار','التجار فقط','الأطفال فقط'],0)]},
+{t:'بر الوالدين والأسرة',s:['بر الوالدين من أعظم الواجبات، قال تعالى: وقضى ربك ألا تعبدوا إلا إياه وبالوالدين إحسانًا.','قال النبي صلى الله عليه وسلم لمن سأله عن أحق الناس بحسن صحبته: أمك، ثم أمك، ثم أمك، ثم أبوك.','ومن البر طاعتهما في المعروف، والدعاء لهما، وصلة أرحامهما.'],q:[mkQ('أحق الناس بحسن الصحبة…',['الأم','الصديق','الجار'],0),mkQ('من صور البر…',['الدعاء لهما وطاعتهما بالمعروف','رفع الصوت عليهما','تجاهلهما'],0),mkQ('بر الوالدين من…',['أعظم الواجبات','أمور غير مهمة','الأمور الممنوعة'],0)]},
+{t:'العلم في الإسلام',s:['أول ما نزل من القرآن كلمة اقرأ، وهذا يدل على مكانة العلم في الإسلام.','قال تعالى: قل هل يستوي الذين يعلمون والذين لا يعلمون. وقال النبي صلى الله عليه وسلم: طلب العلم فريضة على كل مسلم.','وقد أسهم علماء المسلمين في الطب والفلك والرياضيات والكيمياء، مثل ابن الهيثم والخوارزمي وابن سينا.'],q:[mkQ('أول ما نزل من القرآن…',['اقرأ','قل هو الله أحد','الحمد لله'],0),mkQ('طلب العلم…',['فريضة على كل مسلم','عمل ممنوع','للكبار فقط'],0),mkQ('الخوارزمي اشتهر في…',['الرياضيات','الشعر','البناء فقط'],0)]}
+];
+var REL_C=[
+{t:'الوصايا العشر',s:['الوصايا العشر هي تعاليم أعطاها الله لموسى النبي على جبل سيناء لتنظيم علاقة الإنسان بالله وبالناس.','منها: لا يكن لك آلهة أخرى أمامي، أكرم أباك وأمك، لا تقتل، لا تسرق، لا تشهد بالزور.'],q:[mkQ('على أي جبل أُعطيت الوصايا العشر لموسى؟',['جبل سيناء','جبل الزيتون','جبل الجودي'],0),mkQ('من الوصايا…',['أكرم أباك وأمك','اكذب أحيانًا','خذ حق غيرك'],0),mkQ('عدد الوصايا…',['عشر','سبع','اثنتا عشرة'],0)]},
+{t:'محبة القريب: السامري الصالح',s:['حكى السيد المسيح مَثَل السامري الصالح ليعلّمنا أن قريبنا هو كل إنسان محتاج إلى مساعدتنا.','رجل جُرح على الطريق، فمرّ به كاهن ولاوي ولم يساعداه، أما السامري فضمد جراحه واعتنى به.'],q:[mkQ('ماذا يعلّمنا مثل السامري الصالح؟',['أن نحب ونساعد كل محتاج','أن نتجاهل الغرباء','أن نبتعد عن الناس'],0),mkQ('من الذي ساعد الجريح؟',['السامري','الكاهن','اللاوي'],0),mkQ('قريبنا هو…',['كل إنسان محتاج','أهلنا فقط','أصدقاؤنا فقط'],0)]},
+{t:'الصلاة الربانية',s:['علّم السيد المسيح تلاميذه الصلاة الربانية التي تبدأ بقولنا: أبانا الذي في السماوات.','تعلّمنا هذه الصلاة أن نطلب خبزنا اليومي، وأن نغفر للآخرين كما يغفر الله لنا، وأن نطلب النجاة من الشرير.'],q:[mkQ('تبدأ الصلاة الربانية بـ…',['أبانا الذي في السماوات','سبحان الله','باسم الآب'],0),mkQ('تعلّمنا الصلاة أن…',['نغفر للآخرين','نحقد على الناس','نكذب'],0),mkQ('من علّم الصلاة الربانية؟',['السيد المسيح','موسى','داود'],0)]},
+{t:'ميلاد السيد المسيح',s:['وُلد السيد المسيح في بيت لحم من العذراء مريم، وبشّر الملاك الرعاة بميلاده.','ويحتفل الأقباط بعيد الميلاد في السابع من يناير، وقد هرب الطفل مع مريم ويوسف إلى مصر.'],q:[mkQ('وُلد السيد المسيح في…',['بيت لحم','القاهرة','روما'],0),mkQ('أمه هي…',['العذراء مريم','سارة','رفقة'],0),mkQ('هربت العائلة المقدسة إلى…',['مصر','اليونان','بابل'],0)]},
+{t:'المحبة والغفران',s:['المحبة أعظم الفضائل، وقال السيد المسيح: أحبوا أعداءكم وباركوا لاعنيكم.','والغفران يعني أن نسامح من أخطأ إلينا، وبه يعيش الناس في سلام.'],q:[mkQ('أعظم الفضائل…',['المحبة','الغضب','الكبرياء'],0),mkQ('الغفران يعني…',['المسامحة','الانتقام','الصمت'],0),mkQ('قال السيد المسيح أحبوا…',['أعداءكم','أنفسكم فقط','أموالكم'],0)]}
+];
+(function(){[ENG_Q].forEach(function(M){for(var k in M)M[k].forEach(function(q){var right=q.a[q.c],arr=q.a.slice(),i,j,t;for(i=arr.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=arr[i];arr[i]=arr[j];arr[j]=t}q.a=arr;q.c=arr.indexOf(right)})});
+[ARA_SECS,REL_I,REL_C].forEach(function(L){L.forEach(function(s){s.q.forEach(function(q){var right=q.a[q.c],arr=q.a.slice(),i,j,t;for(i=arr.length-1;i>0;i--){j=Math.floor(Math.random()*(i+1));t=arr[i];arr[i]=arr[j];arr[j]=t}q.a=arr;q.c=arr.indexOf(right)})})})})();
+
+
+/* ===== SAS Adventure V7.0.6 — part A: online voice fallback, English / Arabic / Religion classes ===== */
+var S6={voiceMode:'auto',gender:'female',ng:false,ngQ:'high',dev:false};
+try{var _s6=JSON.parse(localStorage.getItem('sas706_prefs')||'{}');for(var _k6 in _s6)S6[_k6]=_s6[_k6]}catch(e){}
+function s6Save(){try{localStorage.setItem('sas706_prefs',JSON.stringify(S6))}catch(e){}}
+
+/* ---- male / female system voice choice ---- */
+var s6OldPick=s5Pick;
+s5Pick=function(lang){
+  if(S5.voiceURI)return s6OldPick(lang);
+  var v=s5LoadVoices(),pre=lang.slice(0,2).toLowerCase(),c=[],i;
+  for(i=0;i<v.length;i++)if(v[i].lang.toLowerCase().replace('_','-').indexOf(pre)===0)c.push(v[i]);
+  if(!c.length)return null;
+  var fem=/female|zira|hoda|salma|laila|leila|samantha|karen|susan|hazel|aria|jenny|sara|moira|tessa|fiona|victoria|amira|zariyah|libby|sonia|natasha|joanna|amy|emma/i,
+      mal=/(^|[^a-z])male|david|mark|george|james|daniel|alex\b|fred|guy|tarik|naayf|maged|majed|hamed|shakir|bassel|ryan|brian|matthew|thomas|oliver|rishi/i;
+  var want=S6.gender==='male'?function(n){return mal.test(n)&&!/female/i.test(n)}:function(n){return fem.test(n)};
+  var exact=lang.toLowerCase();
+  for(i=0;i<c.length;i++)if(want(c[i].name)&&c[i].lang.toLowerCase().replace('_','-')===exact)return c[i];
+  for(i=0;i<c.length;i++)if(want(c[i].name))return c[i];
+  for(i=0;i<c.length;i++)if(c[i].lang.toLowerCase().replace('_','-')===exact)return c[i];
+  return c[0]};
+function s6HasVoice(lang){try{return !!s5Pick(lang)}catch(e){return false}}
+
+/* ---- online voices (free web TTS) used when this device has no voice for the language ---- */
+var s6OnTok=0,s6OnAudio=null,s6OnlineFail=0;
+function s6Provs(lang,g){
+  var ar=lang.slice(0,2).toLowerCase()==='ar',fe=g!=='male';
+  function se(v,low){return{n:'se-'+v,low:low,url:function(t){return'https://api.streamelements.com/kappa/v2/speech?voice='+v+'&text='+encodeURIComponent(t)}}}
+  function gg(l,low){return{n:'g-'+l,low:low,url:function(t){return'https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl='+l+'&q='+encodeURIComponent(t)}}}
+  if(ar)return fe?[se('Zeina'),gg('ar')]:[gg('ar',true),se('Zeina',true)];
+  return fe?[se('Joanna'),se('Amy'),gg('en')]:[se('Brian'),se('Matthew'),gg('en',true)]}
+function s6OnlineSpeak(text,lang,onEnd,onFail){
+  var chunks=s5Chunks(text);if(!chunks.length){if(onEnd)setTimeout(onEnd,0);return true}
+  var tok=++s6OnTok,idx=0,provs=s6Provs(lang,S6.gender);s5Reading=true;
+  function next(){
+    if(tok!==s6OnTok)return;var piece=chunks[idx++];
+    if(!piece){s5Reading=false;s6OnAudio=null;if(onEnd)onEnd();return}
+    (function tryP(k){
+      if(tok!==s6OnTok)return;
+      if(k>=provs.length){s6OnlineFail++;s5Reading=false;s6OnAudio=null;if(onFail)onFail();return}
+      var p=provs[k],a=new Audio(),done=false,to;
+      s6OnAudio=a;a.preload='auto';
+      try{a.src=p.url(piece)}catch(e){tryP(k+1);return}
+      var rate=Math.max(.6,Math.min(1.4,(S5.rate||.92)/.92));
+      if(p.low){rate=Math.max(.6,rate*.84);try{a.preservesPitch=false;a.mozPreservesPitch=false;a.webkitPreservesPitch=false}catch(e){}}
+      try{a.playbackRate=rate}catch(e){}
+      function fail(){if(done)return;done=true;clearTimeout(to);try{a.pause()}catch(e){}tryP(k+1)}
+      a.onerror=fail;
+      a.onended=function(){if(done)return;done=true;clearTimeout(to);s6OnlineFail=0;next()};
+      to=setTimeout(function(){if(!done&&a.currentTime===0)fail()},9000);
+      var pr;try{pr=a.play()}catch(e){fail();return}
+      if(pr&&pr.catch)pr.catch(fail)})(0)}
+  next();return true}
+var s6OldStop=s5Stop;
+s5Stop=function(){s6OnTok++;try{if(s6OnAudio){s6OnAudio.onended=null;s6OnAudio.onerror=null;s6OnAudio.pause();s6OnAudio=null}}catch(e){}s6OldStop()};
+var s6SysSpeak=s5Speak;
+s5Speak=function(text,lang,onEnd,onFail){
+  s5Stop();
+  var mode=S6.voiceMode,hasSys=!!(window.speechSynthesis&&window.SpeechSynthesisUtterance);
+  var useOn=mode==='online'||(mode==='auto'&&(!hasSys||!s6HasVoice(lang)));
+  if(useOn&&mode==='auto'&&s6OnlineFail>=3&&hasSys)useOn=false;
+  if(useOn)return s6OnlineSpeak(text,lang,onEnd,function(){if(hasSys&&mode!=='online')s6SysSpeak(text,lang,onEnd,onFail);else if(onFail)onFail()});
+  return s6SysSpeak(text,lang,onEnd,function(){if(mode==='auto'&&s6OnlineFail<3)s6OnlineSpeak(text,lang,onEnd,onFail);else if(onFail)onFail()})};
+s5Speak.tok=0;
+
+/* ---------- SUBJECT CLASSES (English / Arabic / Religion) ---------- */
+var subIdx={11:0,12:0,13:0},subTrack=0,subQuiz=false,subPrevHud='';
+var SUBN={11:'English',12:'اللغة العربية',13:'التربية الدينية'};
+function subIsAr(L){return L===12||L===13}
+function subSecs(L){return L===11?ENG_SECS:L===12?ARA_SECS:(subTrack?REL_C:REL_I)}
+function subSec(L){L=L||historyLesson;var a=subSecs(L);return a[Math.max(0,Math.min(a.length-1,subIdx[L]||0))]}
+function subCount(){var L=historyLesson,s=subSec(L);return L===11?(s.p[1]-s.p[0]+1):s.s.length}
+function subPageNo(){var n=subCount();return((historyPage%n)+n)%n}
+function subBank(){var L=historyLesson,s=subSec(L);return L===11?(ENG_Q[subIdx[11]]||[]):s.q}
+var s6OldCount=sas704Count;sas704Count=function(){var L=historyLesson;if(L>=11&&L<=13)return subCount();return s6OldCount()};
+var s6OldBank=sas704Bank;sas704Bank=function(){var L=historyLesson;if(L>=11&&L<=13)return subBank();return s6OldBank()};
+var s6BoardCache={};
+function s6NoPdfURL(title,page,count){
+  var k=title+'|'+page+'|'+count;if(s6BoardCache[k])return s6BoardCache[k];
+  var c=document.createElement('canvas');c.width=1024;c.height=576;var g=c.getContext('2d');
+  var gr=g.createLinearGradient(0,0,0,576);gr.addColorStop(0,'#16382c');gr.addColorStop(1,'#0c2018');g.fillStyle=gr;g.fillRect(0,0,1024,576);
+  g.strokeStyle='#d7b56d';g.lineWidth=10;g.strokeRect(14,14,996,548);g.textAlign='center';
+  g.fillStyle='#ffe9a6';g.font='bold 62px Arial,Tahoma,sans-serif';g.fillText("sorry we don't have the PDF",512,215);
+  g.fillStyle='#ffffff';g.font='bold 42px Arial,Tahoma,sans-serif';g.fillText('عذرًا، لا يوجد لدينا ملف PDF لهذه المادة',512,290);
+  g.fillStyle='#9fe3b0';g.font='bold 38px Arial,Tahoma,sans-serif';g.fillText(title,512,400);
+  g.fillStyle='#bfe9d0';g.font='26px Arial,Tahoma,sans-serif';g.fillText((page+1)+' / '+count,512,455);
+  g.font='22px Arial,Tahoma,sans-serif';g.fillStyle='#9ec7b3';g.fillText('The teacher reads the lesson notes aloud • المعلم يقرأ ملخص الدرس',512,520);
+  return s6BoardCache[k]=c.toDataURL('image/png')}
+var s6OldPath=s5Path;
+s5Path=function(L,i){
+  if(L===11){var n=subCount(),pn=ENG_SECS[subIdx[11]].p[0]+(((i%n)+n)%n);return'lesson/english/pages/page_'+s5Pad(pn,2)+'.jpg'}
+  if(L===12||L===13){var m=subCount();return s6NoPdfURL(subSec(L).t,((i%m)+m)%m,m)}
+  return s6OldPath(L,i)};
+var s6OldPT=s5PageText;
+s5PageText=function(){var L=historyLesson;
+  if(L===11){var pn=ENG_SECS[subIdx[11]].p[0]+subPageNo();return{lang:'en-US',text:(window.ENG_TEXT&&ENG_TEXT[pn-1])||('Page '+pn+'. '+ENG_SECS[subIdx[11]].t+'.')}}
+  if(L===12||L===13){return{lang:'ar-EG',text:subSec(L).s[subPageNo()]||''}}
+  return s6OldPT()};
+var s6OldRL=renderLesson;renderLesson=function(){if(historyLesson>=11&&historyLesson<=13){subBannerRefresh();return}s6OldRL()};
+var s6OldLN=s5LessonName;s5LessonName=function(L){return L>=11&&L<=13?SUBN[L]:s6OldLN(L)};
+
+/* ---- HUD, banner, picker ---- */
+function subHud(L){
+  var ar=subIsAr(L),g=S6.gender==='male';
+  return ar?'<button data-a="subPrev">◀ السابقة</button><button data-a="subNext">التالية ▶</button><button data-a="subRead">🔊 اقرأ لي</button><button data-a="subStop">⏹ إيقاف</button><button data-a="subPick">📚 اختيار الدرس</button><button data-a="subQuestion">❓ أسئلة</button><button data-a="subVoice">🎙 الصوت: '+(g?'ذكر':'أنثى')+'</button><button data-a="subBack">🏫 رجوع للمدرسة</button><button data-a="quit">الخروج للقائمة</button>'
+    :'<button data-a="subPrev">◀ Previous page</button><button data-a="subNext">Next page ▶</button><button data-a="subRead">🔊 Read aloud</button><button data-a="subStop">⏹ Stop</button><button data-a="subPick">📚 Choose lesson</button><button data-a="subQuestion">❓ Questions</button><button data-a="subVoice">🎙 Voice: '+(g?'Male':'Female')+'</button><button data-a="subBack">🏫 Back to school</button><button data-a="quit">Quit to menu</button>'}
+function subBannerRefresh(){var b=document.getElementById('egyBanner');if(b&&b.style.display!=='none')egyBannerText()}
+var s6OldBT=egyBannerText;
+egyBannerText=function(){var L=historyLesson;if(L<11||L>13){s6OldBT();return}
+  var b=document.getElementById('egyBanner');if(!b)return;var ar=subIsAr(L),n=subCount();b.dir=ar?'rtl':'ltr';
+  var kind=L===13?(subTrack?'✝ ':'☪ '):'';
+  b.textContent=(L===11?'📘 English class • ':'📗 '+SUBN[L]+' • ')+kind+subSec(L).t+(ar?' • صفحة ':' • page ')+(subPageNo()+1)+' / '+n};
+function subPickUI(show){
+  var o=document.getElementById('subPick');
+  if(!o){o=document.createElement('div');o.id='subPick';o.className='sas703Overlay';o.style.display='none';document.body.appendChild(o);
+    o.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-sub]');if(t){subChoose(parseInt(t.getAttribute('data-sub'),10));return}
+      var tr=e.target.closest&&e.target.closest('[data-subtrack]');if(tr){subTrack=parseInt(tr.getAttribute('data-subtrack'),10);subIdx[13]=0;subPickUI(true);return}
+      if(e.target.id==='subPickClose')o.style.display='none'})}
+  if(show){var L=historyLesson,ar=subIsAr(L),arr=subSecs(L),h='<div class="sas703QuizCard" style="max-width:760px;text-align:'+(ar?'right':'left')+'" dir="'+(ar?'rtl':'ltr')+'"><h1>'+(ar?'📚 اختر الدرس — '+SUBN[L]:'📚 Choose a lesson — English')+'</h1>';
+    if(L===13)h+='<p><button type="button" data-subtrack="0" style="margin:3px;font-size:18px'+(subTrack?'':';outline:3px solid #ffe08a')+'">☪ التربية الإسلامية</button><button type="button" data-subtrack="1" style="margin:3px;font-size:18px'+(subTrack?';outline:3px solid #ffe08a':'')+'">✝ التربية المسيحية</button></p>';
+    if(L===12||L===13)h+='<p style="font-size:14px;opacity:.85">ملاحظة: لا يوجد ملف PDF لهذه المادة، فالمعلم يقرأ ملخصات عامة للصف الأول الثانوي.</p>';
+    else h+='<p style="font-size:14px;opacity:.85">The teacher reads the booklet page by page. Pick a part:</p>';
+    arr.forEach(function(s,i){h+='<button type="button" data-sub="'+i+'" style="margin:3px;font-size:17px">'+(i+1)+'. '+s.t+'</button>'});
+    h+='<p><button type="button" id="subPickClose">'+(ar?'إغلاق':'Close')+'</button></p></div>';o.innerHTML=h}
+  o.style.display=show?'flex':'none'}
+function subChoose(i){var L=historyLesson;subIdx[L]=i;historyPage=0;lessonPage=0;subPickUI(false);s5Stop();egyBannerText();
+  sas705Msg(subIsAr(L)?'اخترت: '+subSec(L).t+' — المعلم يقرأ الآن.':'You chose: '+subSec(L).t+' — the teacher is reading now.');setTimeout(s5ReadNow,400)}
+function subEnter(L){
+  if(mode!=='school')return;subPrevHud=$('hud').innerHTML;egyPrevHud=subPrevHud;egyOwner=1;
+  var tr=$('historyTransition');tr.textContent=subIsAr(L)?'📗 جارٍ الانتقال إلى حصة '+SUBN[L]:'📘 Going to English class';tr.className='historyTransition on';effect('jump');
+  setTimeout(function(){tr.className='historyTransition';historyLesson=L;historyPage=0;lessonPage=0;projectiles=[];staffVisible=false;foundState=false;$('staffBadge').style.display='none';$('paperBadge').style.display='none';
+    room='egy';x=0;z=-1;try{music('school')}catch(e){}$('hud').innerHTML=subHud(L);screen('game');egyBanner(true);
+    sas705Msg(subIsAr(L)?'أهلًا بك! اختر الدرس ليبدأ المعلم القراءة.':'Welcome to class! Choose a lesson and the teacher will read it.');subPickUI(true);
+    cancelAnimationFrame(raf);raf=requestAnimationFrame(drawFrame)},1300)}
+
+/* ---- the classroom itself ---- */
+var s6OldDrawEgy=drawEgyClass;
+function drawSubClass(){
+  var L=historyLesson,now=Date.now(),i,k,th=L===11?{f:[.6,.68,.85,1],w:[.9,.93,.98,1],t:[.1,.3,.7,1],a:[.95,.8,.3,1]}:L===12?{f:[.55,.72,.52,1],w:[.93,.96,.88,1],t:[.12,.5,.25,1],a:[.9,.75,.25,1]}:{f:[.82,.74,.56,1],w:[.97,.94,.85,1],t:[.1,.4,.3,1],a:[.85,.7,.25,1]};
+  floor(th.f);
+  box(0,2.2,-10,20,2.5,.3,th.w);box(0,3.95,-9.85,20,.14,.25,th.t);box(0,.38,-9.85,20,.1,.25,th.a);
+  for(k=-8;k<=8;k+=1.6){box(k,3.55,-9.8,.35,.22,.04,th.t);box(k,3.55,-9.79,.12,.09,.05,th.a)}
+  [-9,9].forEach(function(cx){box(cx,1.6,-9.2,.4,1.6,.4,th.w);box(cx,3.3,-9.2,.62,.2,.62,th.a);ball3(cx,3.62,-9.2,.28,th.t)});
+  if(L===11){draw3DText('ENGLISH',-6.2,2.3,-9.62,.07,th.t);draw3DText('ABC',6.2,2.3,-9.62,.09,[.8,.2,.2,1])}
+  else if(L===12){for(i=0;i<5;i++)box(-6.5+i*.45,2.2+(i%2)*.1,-9.62,.18,.6,.04,[[.8,.2,.2,1],[.2,.5,.8,1],[.9,.7,.1,1],[.2,.6,.3,1],[.5,.3,.7,1]][i]);box(6.2,2.5,-9.62,.9,.4,.04,th.t);box(6.2,2.5,-9.58,.7,.04,.04,th.w)}
+  else if(subTrack){box(-6.2,2.5,-9.62,.18,.8,.05,th.a);box(-6.2,2.7,-9.62,.5,.16,.05,th.a);box(6.2,2.5,-9.62,.7,.5,.04,th.t)}
+  else{ball3(-6.2,2.5,-9.62,.42,th.a);ball3(-6.05,2.55,-9.55,.36,th.w);ball3(6.2,2.5,-9.62,.1,th.a);box(6.2,2.0,-9.62,.5,.05,.04,th.t)}
+  box(0,2.1,-9.72,2.75,1.95,.06,[.1,.09,.08,1]);box(0,2.1,-9.69,2.65,1.87,.02,th.a);
+  var n=subCount(),pg=subPageNo(),key='sub:'+L+':'+subIdx[L]+':'+pg+(L===13?':'+subTrack:'');
+  s5BoardDraw(key,s5Path(L,pg),0,2.1,-9.64,5.0,3.7);
+  var ty=-8.3,ts=s5Reading;person3(-3.9,ty,L===11?[.2,.35,.7,1]:[.3,.5,.3,1],Math.sin(now/900)*.12,[.8,.58,.42,1],0,.2);
+  box(-3.9,1.9,ty,.3,.06,.3,[.35,.2,.1,1]);
+  if(ts)box(-3.9,1.46,ty+.19,.05,.012+.012*Math.abs(Math.sin(now/110)),.02,[.4,.05,.05,1]);
+  if(ts)for(i=0;i<3;i++)ball3(-3.9+.4+i*.18,1.9+((now/400+i*.3)%1)*.6,ty+.2,.045,[.95,.85,.4,1]);
+  var skins=[[.88,.68,.52,1],[.7,.5,.36,1],[.8,.6,.45,1],[.6,.42,.3,1]],cols=[[.2,.45,.7,1],[.7,.25,.3,1],[.25,.6,.4,1],[.65,.5,.15,1],[.45,.3,.65,1],[.2,.2,.25,1],[.75,.45,.2,1],[.3,.55,.6,1]];
+  var seats=[[-7,-6],[-3.5,-6],[3.5,-6],[7,-6],[-7,-3.2],[-3.5,-3.2],[3.5,-3.2],[7,-3.2]];
+  for(i=0;i<seats.length;i++){var sx=seats[i][0],sz=seats[i][1];box(sx,.7,sz-.62,.55,.05,.34,[.58,.4,.2,1]);box(sx-.5,.35,sz-.62,.04,.35,.04,[.3,.2,.1,1]);box(sx+.5,.35,sz-.62,.04,.35,.04,[.3,.2,.1,1]);egySeated(sx,sz,cols[i],skins[i%4],now,i)}
+}
+drawEgyClass=function(){var L=historyLesson;if(L>=11&&L<=13){drawSubClass();return}s6OldDrawEgy()};
+
+/* ---- enter / navigate / quiz ---- */
+var s6OldEnterH=enterHistory;enterHistory=function(who){if(historyLesson>=11)historyLesson=2;s6OldEnterH(who)};
+var s6OldAction=action;
+action=function(a){
+  if(a==='engClass'){subEnter(11);return}if(a==='araClass'){subEnter(12);return}if(a==='relClass'){subEnter(13);return}
+  var L=historyLesson;
+  if(L>=11&&L<=13&&room==='egy'){
+    if(a==='subPrev'||a==='subNext'){var c=subCount();historyPage=(historyPage+(a==='subNext'?1:-1)+c)%c;lessonPage=historyPage;egyBannerText();s5Stop();setTimeout(s5ReadNow,150);return}
+    if(a==='subRead'){S5.systemVoice=true;s5ReadNow();return}
+    if(a==='subStop'){s5Stop();return}
+    if(a==='subPick'){subPickUI(true);return}
+    if(a==='subVoice'){S6.gender=S6.gender==='male'?'female':'male';s6Save();$('hud').innerHTML=subHud(L);s5Stop();setTimeout(s5ReadNow,150);return}
+    if(a==='subBack'){egyLeave();return}
+    if(a==='subQuestion'){subQuiz=true;historyQuestion();return}
+  }
+  if(a==='backHistory'&&subQuiz){subQuiz=false;screen('game');cancelAnimationFrame(raf);raf=requestAnimationFrame(drawFrame);var L2=historyLesson;if(L2>=11&&L2<=13){$('hud').innerHTML=subHud(L2);egyBanner(true);sas705Msg(subIsAr(L2)?'رجعت إلى الحصة.':'Back to class.')}return}
+  return s6OldAction(a)};
+var s6OldShowQ=showHistoryQuestion;
+showHistoryQuestion=function(){s6OldShowQ();var L=historyLesson,ar=subIsAr(L);if(L<11||L>13)return;egyBanner(false);
+  var pn=document.querySelector('#historyQuiz .panel');if(pn)pn.dir=ar?'rtl':'ltr';
+  var h1=document.querySelector('#historyQuiz h1');if(h1)h1.textContent=ar?'اختبر نفسك — '+SUBN[L]:'English Check';
+  if(ar){var qt=$('historyQuestionText');if(qt)qt.textContent=qt.textContent.replace(/^Question (\d+) of (\d+):/,'السؤال $1 من $2:');
+    var btn=document.querySelector('#historyQuiz [data-a="nextHistoryQuestion"]');if(btn)btn.textContent='◀ السؤال التالي';
+    var bk=document.querySelector('#historyQuiz [data-a="backHistory"]');if(bk)bk.textContent='رجوع';
+    var rs=$('historyQuizResult');if(rs)rs.textContent='اختر إجابة ثم اضغط السؤال التالي.';
+    if(historyQuizIndex>=historyQuizBank.length){$('historyFinalScore').textContent='نتيجتك: '+historyQuizScore+' / '+historyQuizBank.length;$('historyFinalMessage').textContent=historyQuizScore===historyQuizBank.length?'ممتاز! أجبت على كل الأسئلة بشكل صحيح.':'جهد جميل! راجع الدرس وحاول مرة أخرى.'}}
+  var ti=document.querySelector('#historyQuiz [data-a="typedCheck"]');if(ti)ti.style.display='none';var hn=document.querySelector('#historyQuiz [data-a="hint"]');if(hn)hn.style.display='none';var ty=$('typedAnswer');if(ty)ty.style.display='none'};
+document.addEventListener('click',function(e){var L=historyLesson;if(!subIsAr(L))return;var n=e.target;while(n&&n!==document){if(n.getAttribute&&n.hasAttribute('data-hanswer')){setTimeout(function(){var rs=$('historyQuizResult');if(rs)rs.textContent=n.getAttribute('data-hanswer')==='right'?'✔ إجابة صحيحة! اضغط السؤال التالي.':'✘ ليست صحيحة. الإجابة الصحيحة مظللة. اضغط السؤال التالي.'},0);return}n=n.parentNode}});
+
+/* ---- buttons in the school HUD + movement limits ---- */
+var s6OldFrame=drawFrame;
+drawFrame=function(){
+  try{var hd=$('hud');if(hd&&mode==='school'&&(room==='yard'||room==='class'||room==='hall')&&!hd.querySelector('[data-a="engClass"]'))hd.insertAdjacentHTML('beforeend',' <button data-a="engClass">📘 English</button><button data-a="araClass">📗 العربي</button><button data-a="relClass">🕌 الدين</button>')}catch(e){}
+  s6OldFrame()};
+
+
+/* ===== SAS Adventure V7.0.6 — part B: NEW GRAPHICS (BETA) =====
+   WebGL2 (when available) + MSAA, per-pixel PBR-style lighting with rounded-edge normals, real-time shadow map,
+   procedural sky with clouds, ACES tone-mapping, organic characters and crocodile, optional OBJ models. */
+var NGQ={medium:{ss:1.0,max:1600,sh:0,R:20},high:{ss:1.35,max:1920,sh:1024,R:17},ultra:{ss:1.8,max:2560,sh:2048,R:19}};
+var ng={on:false,ready:false,prog:null,classic:null,sky:null,shp:null,fbo:null,tex:null,rb:null,shSize:0,list:[],begin:false,inShadow:false,eye:[0,3,7],lvp:null,shOn:0,vp:null,vpV:null,vpP:null,skyBuf:null,gl2:false,err:'',faceProg:null,hi:null};
+function ngOn(){return ng.on&&ng.ready}
+function rz(t){var a=ident(),c=Math.cos(t),s=Math.sin(t);a[0]=c;a[1]=s;a[4]=-s;a[5]=c;return a}
+function inv4(m){var i=new Array(16),d;
+  i[0]=m[5]*m[10]*m[15]-m[5]*m[11]*m[14]-m[9]*m[6]*m[15]+m[9]*m[7]*m[14]+m[13]*m[6]*m[11]-m[13]*m[7]*m[10];
+  i[4]=-m[4]*m[10]*m[15]+m[4]*m[11]*m[14]+m[8]*m[6]*m[15]-m[8]*m[7]*m[14]-m[12]*m[6]*m[11]+m[12]*m[7]*m[10];
+  i[8]=m[4]*m[9]*m[15]-m[4]*m[11]*m[13]-m[8]*m[5]*m[15]+m[8]*m[7]*m[13]+m[12]*m[5]*m[11]-m[12]*m[7]*m[9];
+  i[12]=-m[4]*m[9]*m[14]+m[4]*m[10]*m[13]+m[8]*m[5]*m[14]-m[8]*m[6]*m[13]-m[12]*m[5]*m[10]+m[12]*m[6]*m[9];
+  i[1]=-m[1]*m[10]*m[15]+m[1]*m[11]*m[14]+m[9]*m[2]*m[15]-m[9]*m[3]*m[14]-m[13]*m[2]*m[11]+m[13]*m[3]*m[10];
+  i[5]=m[0]*m[10]*m[15]-m[0]*m[11]*m[14]-m[8]*m[2]*m[15]+m[8]*m[3]*m[14]+m[12]*m[2]*m[11]-m[12]*m[3]*m[10];
+  i[9]=-m[0]*m[9]*m[15]+m[0]*m[11]*m[13]+m[8]*m[1]*m[15]-m[8]*m[3]*m[13]-m[12]*m[1]*m[11]+m[12]*m[3]*m[9];
+  i[13]=m[0]*m[9]*m[14]-m[0]*m[10]*m[13]-m[8]*m[1]*m[14]+m[8]*m[2]*m[13]+m[12]*m[1]*m[10]-m[12]*m[2]*m[9];
+  i[2]=m[1]*m[6]*m[15]-m[1]*m[7]*m[14]-m[5]*m[2]*m[15]+m[5]*m[3]*m[14]+m[13]*m[2]*m[7]-m[13]*m[3]*m[6];
+  i[6]=-m[0]*m[6]*m[15]+m[0]*m[7]*m[14]+m[4]*m[2]*m[15]-m[4]*m[3]*m[14]-m[12]*m[2]*m[7]+m[12]*m[3]*m[6];
+  i[10]=m[0]*m[5]*m[15]-m[0]*m[7]*m[13]-m[4]*m[1]*m[15]+m[4]*m[3]*m[13]+m[12]*m[1]*m[7]-m[12]*m[3]*m[5];
+  i[14]=-m[0]*m[5]*m[14]+m[0]*m[6]*m[13]+m[4]*m[1]*m[14]-m[4]*m[2]*m[13]-m[12]*m[1]*m[6]+m[12]*m[2]*m[5];
+  i[3]=-m[1]*m[6]*m[11]+m[1]*m[7]*m[10]+m[5]*m[2]*m[11]-m[5]*m[3]*m[10]-m[9]*m[2]*m[7]+m[9]*m[3]*m[6];
+  i[7]=m[0]*m[6]*m[11]-m[0]*m[7]*m[10]-m[4]*m[2]*m[11]+m[4]*m[3]*m[10]+m[8]*m[2]*m[7]-m[8]*m[3]*m[6];
+  i[11]=-m[0]*m[5]*m[11]+m[0]*m[7]*m[9]+m[4]*m[1]*m[11]-m[4]*m[3]*m[9]-m[8]*m[1]*m[7]+m[8]*m[3]*m[5];
+  i[15]=m[0]*m[5]*m[10]-m[0]*m[6]*m[9]-m[4]*m[1]*m[10]+m[4]*m[2]*m[9]+m[8]*m[1]*m[6]-m[8]*m[2]*m[5];
+  d=m[0]*i[0]+m[1]*i[4]+m[2]*i[8]+m[3]*i[12];if(!d)return ident();d=1/d;for(var k=0;k<16;k++)i[k]*=d;return i}
+var s6RawLook=look;
+
+/* ---- WebGL2 + MSAA context when the saved setting asks for it (takes effect at the next start) ---- */
+(function(){var c=$('world');if(!c||!S6.ng)return;var og=c.getContext.bind(c);
+  c.getContext=function(t,o){if(t==='webgl'||t==='experimental-webgl'){var g=null;
+      try{g=og('webgl2',{alpha:false,antialias:true,powerPreference:'high-performance'})}catch(e){}
+      if(g){ng.gl2=true;return g}
+      try{g=og('webgl',{alpha:false,antialias:true,powerPreference:'high-performance'})}catch(e){}
+      if(g)return g}
+    return og(t,o)}})();
+
+/* ---- shaders ---- */
+var NG_VS='attribute vec3 aPos;attribute vec3 aNorm;uniform mat4 uMVP;uniform mat4 uModel;varying vec3 vW;varying vec3 vN;varying vec3 vO;varying vec3 vNo;varying vec3 vS;varying vec3 vR0;varying vec3 vR1;varying vec3 vR2;'+
+'void main(){vec3 c0=uModel[0].xyz,c1=uModel[1].xyz,c2=uModel[2].xyz;vec3 s=max(vec3(length(c0),length(c1),length(c2)),vec3(0.0001));vS=s;vR0=c0/s.x;vR1=c1/s.y;vR2=c2/s.z;vO=aPos;vNo=aNorm;vW=(uModel*vec4(aPos,1.0)).xyz;vN=mat3(uModel)*(aNorm/(s*s));gl_Position=uMVP*vec4(aPos,1.0);}';
+var NG_FS='#ifdef GL_FRAGMENT_PRECISION_HIGH\nprecision highp float;\n#else\nprecision mediump float;\n#endif\n'+
+'uniform vec4 uColor;uniform float uKind;uniform vec3 uEye;uniform vec3 uSun;uniform mat4 uLVP;uniform sampler2D uShadow;uniform float uShOn;uniform float uShSize;uniform vec2 uRes;uniform float uFace;uniform sampler2D uFaceTex;uniform vec3 uSkin;uniform vec3 uHair;'+
+'varying vec3 vW;varying vec3 vN;varying vec3 vO;varying vec3 vNo;varying vec3 vS;varying vec3 vR0;varying vec3 vR1;varying vec3 vR2;'+
+'float hash(vec3 p){p=fract(p*0.3183099+vec3(0.1,0.2,0.3));p*=17.0;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}'+
+'float noise(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.0-2.0*f);return mix(mix(mix(hash(i),hash(i+vec3(1.0,0.0,0.0)),f.x),mix(hash(i+vec3(0.0,1.0,0.0)),hash(i+vec3(1.0,1.0,0.0)),f.x),f.y),mix(mix(hash(i+vec3(0.0,0.0,1.0)),hash(i+vec3(1.0,0.0,1.0)),f.x),mix(hash(i+vec3(0.0,1.0,1.0)),hash(i+vec3(1.0,1.0,1.0)),f.x),f.y),f.z);}'+
+'float unpackD(vec4 c){return dot(c,vec4(1.0,1.0/255.0,1.0/65025.0,1.0/16581375.0));}'+
+'float shadowAt(vec3 wp,vec3 N,float ndl){if(uShOn<0.5)return 1.0;vec4 lp=uLVP*vec4(wp+N*0.05,1.0);vec3 p=lp.xyz/lp.w*0.5+0.5;if(p.x<0.0||p.x>1.0||p.y<0.0||p.y>1.0||p.z>1.0)return 1.0;float bias=0.0030+0.0045*(1.0-ndl);float sh=0.0;float tx=1.0/uShSize;'+
+'for(int i=-1;i<=1;i++){for(int j=-1;j<=1;j++){float d=unpackD(texture2D(uShadow,p.xy+vec2(float(i),float(j))*tx));sh+=(p.z-bias>d)?0.0:1.0;}}sh/=9.0;vec2 e=abs(p.xy-0.5)*2.0;float fade=1.0-smoothstep(0.78,1.0,max(e.x,e.y));return mix(1.0,sh,fade);}'+
+'void main(){vec3 N=normalize(vN);vec3 col=pow(uColor.rgb,vec3(2.2));float ao=1.0;vec3 sc=max(vS,vec3(0.0001));'+
+'if(uKind<0.5){vec3 d=(1.0-abs(vO))*sc;float r=min(0.085,0.45*min(min(sc.x,sc.y),sc.z));vec3 e=clamp(1.0-d/r,0.0,1.0);vec3 an=abs(vNo);vec3 bend=sign(vO)*e*(1.0-an);vec3 nb=normalize(vNo+bend*1.15);N=normalize(mat3(vR0,vR1,vR2)*nb);ao=1.0-0.16*max(max(e.x*(1.0-an.x),e.y*(1.0-an.y)),e.z*(1.0-an.z));}'+
+'vec3 wp=vW;float n1=noise(wp*2.3),n2=noise(wp*9.0);col*=0.92+0.10*n1+0.06*n2;'+
+'if(uKind<0.5&&N.y>0.9&&(sc.x>3.0||sc.z>3.0)){vec2 g=abs(fract(wp.xz*0.5)-0.5);float seam=smoothstep(0.47,0.5,max(g.x,g.y));col*=1.0-0.10*seam;col*=0.93+0.12*noise(vec3(wp.xz*0.6,3.0));if(col.g>col.r*1.2&&col.g>col.b*1.3)col*=0.80+0.40*noise(vec3(wp.xz*7.0,1.0));}'+
+'float gloss=uKind>0.5?0.30:0.10;'+
+'if(uFace>0.5){vec3 o=vO;float rim=length(vec2(o.x,o.y-0.04));float fm=smoothstep(0.05,-0.30,o.z)*(1.0-smoothstep(0.62,0.84,rim));vec2 uv=vec2(0.5-o.x/1.62,0.5+(o.y-0.04)/1.62);vec3 tex=pow(texture2D(uFaceTex,uv).rgb,vec3(2.2));float hm=smoothstep(0.28,0.52,o.y*0.9+o.z*0.6);vec3 b=pow(uSkin,vec3(2.2));b=mix(b,pow(uHair,vec3(2.2)),hm);b=mix(b,tex,fm);col=b;gloss=0.16;}'+
+'vec3 V=normalize(uEye-wp);vec3 L=normalize(uSun);float ndl=max(dot(N,L),0.0);float sh=shadowAt(wp,N,ndl);'+
+'vec3 sunC=vec3(1.0,0.92,0.78)*2.7;vec3 hemi=mix(vec3(0.20,0.17,0.14),vec3(0.42,0.58,0.88),N.y*0.5+0.5)*1.05;float hao=mix(0.72,1.0,smoothstep(0.0,0.9,wp.y));'+
+'vec3 res=col*(sunC*ndl*sh+hemi*ao*hao);vec3 H=normalize(L+V);float sp=pow(max(dot(N,H),0.0),mix(24.0,90.0,gloss))*gloss*sh*ndl;res+=vec3(1.0,0.95,0.85)*sp*1.6;'+
+'float fr=pow(1.0-max(dot(N,V),0.0),3.0);res+=vec3(0.45,0.6,0.9)*fr*0.10*(0.4+0.6*uKind);'+
+'float dist=length(uEye-wp);float f=1.0-exp(-pow(dist*0.017,1.4));float sg=pow(max(dot(-V,L),0.0),6.0);vec3 fogc=mix(vec3(0.62,0.74,0.88),vec3(1.0,0.82,0.6),sg*0.35);res=mix(res,fogc,clamp(f,0.0,0.85));'+
+'vec3 x=res*1.05;x=(x*(2.51*x+0.03))/(x*(2.43*x+0.59)+0.14);x=pow(clamp(x,0.0,1.0),vec3(1.0/2.2));vec2 uv2=gl_FragCoord.xy/uRes;x*=1.0-0.26*pow(length(uv2-0.5)*1.25,2.0);gl_FragColor=vec4(x,uColor.a);}';
+var NG_SKY_VS='attribute vec2 aP;varying vec2 vP;void main(){vP=aP;gl_Position=vec4(aP,0.9999,1.0);}';
+var NG_SKY_FS='precision highp float;varying vec2 vP;uniform mat4 uInvVP;uniform vec3 uSun;uniform float uTime;'+
+'float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.0-2.0*f);return mix(mix(h(i),h(i+vec2(1.0,0.0)),f.x),mix(h(i+vec2(0.0,1.0)),h(i+vec2(1.0,1.0)),f.x),f.y);}'+
+'float fbm(vec2 p){float a=0.5,s=0.0;for(int i=0;i<5;i++){s+=a*n(p);p*=2.03;a*=0.5;}return s;}'+
+'void main(){vec4 a=uInvVP*vec4(vP,-1.0,1.0);vec4 b=uInvVP*vec4(vP,1.0,1.0);vec3 rd=normalize(b.xyz/b.w-a.xyz/a.w);float y=rd.y;vec3 zen=vec3(0.10,0.30,0.72),hor=vec3(0.62,0.74,0.88),gro=vec3(0.30,0.34,0.30);'+
+'vec3 c=mix(hor,zen,pow(clamp(y,0.0,1.0),0.55));if(y<0.0)c=mix(hor,gro,clamp(-y*3.0,0.0,1.0));float sd=max(dot(rd,normalize(uSun)),0.0);c+=vec3(1.0,0.8,0.5)*pow(sd,16.0)*0.35+vec3(1.0,0.95,0.85)*pow(sd,900.0)*8.0;'+
+'if(y>0.0){vec2 p=rd.xz/(y+0.18)*1.4+vec2(uTime*0.01,0.0);float cl=fbm(p);float m=smoothstep(0.52,0.82,cl)*smoothstep(0.0,0.2,y);vec3 cc=mix(vec3(0.75,0.80,0.88),vec3(1.0),pow(cl,1.5));c=mix(c,cc,m*0.85);}'+
+'vec3 x=c*1.05;x=(x*(2.51*x+0.03))/(x*(2.43*x+0.59)+0.14);x=pow(clamp(x,0.0,1.0),vec3(1.0/2.2));gl_FragColor=vec4(x,1.0);}';
+var NG_SH_VS='attribute vec3 aPos;uniform mat4 uLVP;uniform mat4 uModel;void main(){gl_Position=uLVP*uModel*vec4(aPos,1.0);}';
+var NG_SH_FS='precision highp float;vec4 packD(float d){vec4 e=vec4(1.0,255.0,65025.0,16581375.0)*d;e=fract(e);e-=e.yzww*vec4(1.0/255.0,1.0/255.0,1.0/255.0,0.0);return e;}void main(){gl_FragColor=packD(gl_FragCoord.z);}';
+/* classic-mode head with a photo texture (used by the photo avatar when New Graphics is off) */
+var NG_FACE_VS='attribute vec3 aPos;attribute vec3 aNorm;uniform mat4 uMVP;uniform mat4 uModel;varying float light;varying float vFog;varying vec3 vO;void main(){vec3 n=normalize(mat3(uModel)*aNorm);light=0.60+0.40*max(dot(n,normalize(vec3(-0.4,0.8,0.5))),0.0);vec3 w=(uModel*vec4(aPos,1.0)).xyz;vFog=clamp((length(w.xz)-18.0)/48.0,0.0,0.42);vO=aPos;gl_Position=uMVP*vec4(aPos,1.0);}';
+var NG_FACE_FS='precision mediump float;uniform sampler2D uFaceTex;uniform vec3 uSkin;uniform vec3 uHair;varying float light;varying float vFog;varying vec3 vO;void main(){vec3 o=vO;float rim=length(vec2(o.x,o.y-0.04));float fm=smoothstep(0.05,-0.30,o.z)*(1.0-smoothstep(0.62,0.84,rim));vec2 uv=vec2(0.5-o.x/1.62,0.5+(o.y-0.04)/1.62);vec3 tex=texture2D(uFaceTex,uv).rgb;float hm=smoothstep(0.28,0.52,o.y*0.9+o.z*0.6);vec3 b=mix(uSkin,uHair,hm);b=mix(b,tex,fm);gl_FragColor=vec4(mix(b*light,vec3(0.49,0.68,0.76),vFog),1.0);}';
+function ngLink(vs,fs){var p=gl.createProgram();gl.attachShader(p,shader(gl.VERTEX_SHADER,vs));gl.attachShader(p,shader(gl.FRAGMENT_SHADER,fs));gl.bindAttribLocation(p,0,vs.indexOf('aPos')>=0?'aPos':'aP');if(vs.indexOf('aNorm')>=0)gl.bindAttribLocation(p,1,'aNorm');gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));return p}
+function ngU(p,names){names.forEach(function(n){p['u_'+n]=gl.getUniformLocation(p,'u'+n)})}
+function ngInit(){
+  if(ng.ready)return true;if(!gl)return false;
+  try{
+    var p=ngLink(NG_VS,NG_FS);p.pos=0;p.norm=1;p.mvp=gl.getUniformLocation(p,'uMVP');p.model=gl.getUniformLocation(p,'uModel');p.color=gl.getUniformLocation(p,'uColor');p.kind=gl.getUniformLocation(p,'uKind');
+    ngU(p,['Eye','Sun','LVP','Shadow','ShOn','ShSize','Res','Face','FaceTex','Skin','Hair']);
+    var sk=ngLink(NG_SKY_VS,NG_SKY_FS);ngU(sk,['InvVP','Sun','Time']);
+    var sp=ngLink(NG_SH_VS,NG_SH_FS);ngU(sp,['LVP','Model']);
+    var fp=ngLink(NG_FACE_VS,NG_FACE_FS);fp.mvp=gl.getUniformLocation(fp,'uMVP');fp.model=gl.getUniformLocation(fp,'uModel');ngU(fp,['FaceTex','Skin','Hair']);
+    ng.classic=program;ng.prog=p;ng.sky=sk;ng.shp=sp;ng.faceProg=fp;
+    ng.skyBuf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,ng.skyBuf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+    ng.hi=mesh(s6SphereData(28,40));buf.sphereHi=ng.hi;
+    var oc=gl.clear.bind(gl);ng.clearRaw=oc;
+    gl.clear=function(mask){if(ngOn()&&(mask&gl.COLOR_BUFFER_BIT)){try{ngShadow()}catch(e){ng.err=String(e)}ng.list=[]}oc(mask);if(ngOn()&&(mask&gl.COLOR_BUFFER_BIT||mask&gl.DEPTH_BUFFER_BIT))ng.begin=true};
+    ng.ready=true;return true
+  }catch(e){ng.err=String(e&&e.message||e);ng.ready=false;ng.on=false;return false}}
+function s6SphereData(lat,lon){var o=[],i,j,k;for(i=0;i<lat;i++){var a=i*Math.PI/lat,b=(i+1)*Math.PI/lat;for(j=0;j<lon;j++){var c=j*2*Math.PI/lon,d=(j+1)*2*Math.PI/lon;
+  var p=[[Math.sin(a)*Math.cos(c),Math.cos(a),Math.sin(a)*Math.sin(c)],[Math.sin(b)*Math.cos(c),Math.cos(b),Math.sin(b)*Math.sin(c)],[Math.sin(b)*Math.cos(d),Math.cos(b),Math.sin(b)*Math.sin(d)],[Math.sin(a)*Math.cos(d),Math.cos(a),Math.sin(a)*Math.sin(d)]];
+  for(k=0;k<6;k++){var v=p[[0,1,2,0,2,3][k]];o.push(v[0],v[1],v[2],v[0],v[1],v[2])}}}return o}
+
+/* switch the look on/off (works live) */
+function ngApply(){
+  S6.ng=!!S6.ng;s6Save();
+  if(!gl){ng.on=S6.ng;return}
+  if(S6.ng){if(!ngInit()){S6.ng=false;ng.on=false;s6Save();return false}ng.on=true;program=ng.prog;gl.useProgram(program);ng.begin=true}
+  else{ng.on=false;if(ng.classic){program=ng.classic;gl.useProgram(program)}}
+  try{resize()}catch(e){}return true}
+var s6OldInit=init3d;init3d=function(){s6OldInit();if(S6.ng)ngApply()};
+var s6OldResize=resize;
+resize=function(){s6OldResize();if(!ngOn()&&!s6ShotHi)return;var c=$('world'),mw=Math.max(1,window.innerWidth),mh=Math.max(1,window.innerHeight),q=NGQ[S6.ngQ]||NGQ.high,
+  sc=Math.min(q.ss*Math.min(window.devicePixelRatio||1,2)*(s6ShotHi?1.5:1),(s6ShotHi?3000:q.max)/Math.max(mw,mh)),w=Math.max(1,Math.floor(mw*sc)),h=Math.max(1,Math.floor(mh*sc));
+  if(!ngOn()){sc=Math.min(1.5,2400/Math.max(mw,mh));w=Math.max(1,Math.floor(mw*sc));h=Math.max(1,Math.floor(mh*sc))}
+  if(c.width!==w)c.width=w;if(c.height!==h)c.height=h;if(gl){gl.viewport(0,0,c.width,c.height);proj=persp(Math.PI/3,c.width/c.height,.1,120)}};
+var s6ShotHi=false;
+
+/* ---- per-frame begin: uniforms, shadow texture, sky ---- */
+function ngBegin(){
+  ng.begin=false;var p=ng.prog,m=viewM,c=$('world');if(!m)return;
+  var eye=[-(m[0]*m[12]+m[1]*m[13]+m[2]*m[14]),-(m[4]*m[12]+m[5]*m[13]+m[6]*m[14]),-(m[8]*m[12]+m[9]*m[13]+m[10]*m[14])];ng.eye=eye;
+  var t=(Date.now()-s6T0)/1000;
+  /* sky */
+  gl.disable(gl.DEPTH_TEST);gl.depthMask(false);gl.useProgram(ng.sky);gl.bindBuffer(gl.ARRAY_BUFFER,ng.skyBuf);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+  gl.uniformMatrix4fv(ng.sky.u_InvVP,false,inv4(mul(proj,m)));gl.uniform3f(ng.sky.u_Sun,-.4,.8,.5);gl.uniform1f(ng.sky.u_Time,t);gl.drawArrays(gl.TRIANGLES,0,3);
+  gl.depthMask(true);gl.enable(gl.DEPTH_TEST);
+  gl.useProgram(p);
+  gl.uniform3f(p.u_Eye,eye[0],eye[1],eye[2]);gl.uniform3f(p.u_Sun,-.4,.8,.5);gl.uniform2f(p.u_Res,c.width,c.height);gl.uniform1f(p.u_Face,0);gl.uniform1f(p.u_ShOn,ng.shOn);gl.uniform1f(p.u_ShSize,ng.shSize||1024);
+  if(ng.lvp)gl.uniformMatrix4fv(p.u_LVP,false,ng.lvp);
+  gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,ng.tex||null);gl.uniform1i(p.u_Shadow,1);gl.uniform1i(p.u_FaceTex,2);gl.activeTexture(gl.TEXTURE0)}
+var s6T0=Date.now();
+/* ---- shadow map from last frame's geometry ---- */
+function ngShadow(){
+  var q=NGQ[S6.ngQ]||NGQ.high;ng.shOn=0;
+  if(!q.sh||S6.shadows===false||!viewM||!ng.list.length)return;
+  var S=q.sh;
+  if(ng.shSize!==S){
+    if(ng.tex)gl.deleteTexture(ng.tex);if(ng.rb)gl.deleteRenderbuffer(ng.rb);if(!ng.fbo)ng.fbo=gl.createFramebuffer();
+    ng.tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,ng.tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,S,S,0,gl.RGBA,gl.UNSIGNED_BYTE,null);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.NEAREST);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+    ng.rb=gl.createRenderbuffer();gl.bindRenderbuffer(gl.RENDERBUFFER,ng.rb);gl.renderbufferStorage(gl.RENDERBUFFER,gl.DEPTH_COMPONENT16,S,S);
+    gl.bindFramebuffer(gl.FRAMEBUFFER,ng.fbo);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,ng.tex,0);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,ng.rb);
+    var st=gl.checkFramebufferStatus(gl.FRAMEBUFFER);gl.bindFramebuffer(gl.FRAMEBUFFER,null);
+    if(st!==gl.FRAMEBUFFER_COMPLETE){S6.shadows=false;ng.err='shadow fbo '+st;return}
+    ng.shSize=S}
+  var m=viewM,eye=[-(m[0]*m[12]+m[1]*m[13]+m[2]*m[14]),-(m[4]*m[12]+m[5]*m[13]+m[6]*m[14]),-(m[8]*m[12]+m[9]*m[13]+m[10]*m[14])],f=[-m[2],-m[6],-m[10]],fx=Math.round(eye[0]+f[0]*9),fz=Math.round(eye[2]+f[2]*9),R=q.R,
+      Ld=norm([-.4,.8,.5]),foc=[fx,.6,fz],lv=s6RawLook([foc[0]+Ld[0]*50,foc[1]+Ld[1]*50,foc[2]+Ld[2]*50],foc),n=1,fa=120,lp=ident();
+  lp[0]=1/R;lp[5]=1/R;lp[10]=-2/(fa-n);lp[14]=-(fa+n)/(fa-n);lp[15]=1;ng.lvp=mul(lp,lv);
+  var cc=gl.getParameter(gl.COLOR_CLEAR_VALUE),sci=gl.isEnabled(gl.SCISSOR_TEST),vpt=gl.getParameter(gl.VIEWPORT);
+  ng.inShadow=true;gl.bindFramebuffer(gl.FRAMEBUFFER,ng.fbo);gl.viewport(0,0,S,S);gl.disable(gl.SCISSOR_TEST);gl.clearColor(1,1,1,1);ng.clearRaw(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  gl.useProgram(ng.shp);gl.uniformMatrix4fv(ng.shp.u_LVP,false,ng.lvp);gl.enableVertexAttribArray(0);
+  var L=ng.list,i,it,mm,rad,dx,dz,cnt=0;
+  for(i=0;i<L.length;i++){it=L[i];mm=it.m;dx=mm[12]-foc[0];dz=mm[14]-foc[2];rad=Math.max(Math.abs(mm[0])+Math.abs(mm[4])+Math.abs(mm[8]),Math.abs(mm[2])+Math.abs(mm[6])+Math.abs(mm[10]));
+    if(Math.sqrt(dx*dx+dz*dz)-rad>R*1.5)continue;if(it.a<.95)continue;
+    gl.bindBuffer(gl.ARRAY_BUFFER,it.b.b);gl.vertexAttribPointer(0,3,gl.FLOAT,false,24,0);gl.uniformMatrix4fv(ng.shp.u_Model,false,mm);gl.drawArrays(gl.TRIANGLES,0,it.b.count);if(++cnt>7000)break}
+  gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(vpt[0],vpt[1],vpt[2],vpt[3]);if(sci)gl.enable(gl.SCISSOR_TEST);gl.clearColor(cc[0],cc[1],cc[2],cc[3]);ng.inShadow=false;gl.useProgram(ng.prog);ng.shOn=1}
+/* ---- draw replacement while New Graphics is on ---- */
+var s6OldDraw=draw;
+draw=function(mesh,m,color){
+  if(!ng.on||!ng.ready){s6OldDraw(mesh,m,color);return}
+  if(ng.begin)ngBegin();
+  if(ng.vpV!==viewM||ng.vpP!==proj){ng.vp=mul(proj,viewM);ng.vpV=viewM;ng.vpP=proj}
+  if(ng.list.length<9000)ng.list.push({b:mesh,m:m,a:color[3]});
+  var p=ng.prog;gl.bindBuffer(gl.ARRAY_BUFFER,mesh.b);gl.vertexAttribPointer(0,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(1,3,gl.FLOAT,false,24,12);gl.enableVertexAttribArray(0);gl.enableVertexAttribArray(1);
+  gl.uniformMatrix4fv(p.mvp,false,mul(ng.vp,m));gl.uniformMatrix4fv(p.model,false,m);gl.uniform4fv(p.color,color);gl.uniform1f(p.kind,mesh===buf.cube?0:1);
+  gl.drawArrays(gl.TRIANGLES,0,mesh.count)};
+
+/* ---------- organic character ---------- */
+function ngE(M,x,y,z,rx_,ry_,rz_,c){draw(ng.hi,mul(M,mul(tr(x,y,z),sc(rx_,ry_,rz_))),c)}
+function ngSeg(M,len,rw,rd,c){draw(ng.hi,mul(M,mul(tr(0,-len/2,0),sc(rw,len/2,rd))),c);return mul(M,tr(0,-len,0))}
+var NG_HAIR=[[.10,.07,.05,1],[.22,.13,.07,1],[.05,.05,.06,1],[.36,.22,.10,1]];
+function s6Rgb(h,d){var m=/^#([0-9a-f]{6})$/i.exec(h||'');if(!m)return d;var n=parseInt(m[1],16);return[((n>>16)&255)/255,((n>>8)&255)/255,(n&255)/255,1]}
+function ngPerson(x,z,shirt,phase,skin,lift,yaw,o){
+  o=o||{};var h=lift||0,y=yaw||0,sk=skin||[.88,.68,.52,1],pa=.62*Math.sin(phase),pose=o.pose,t=pose?(Date.now()-pose.t0)/1000:0,
+      pants=[.13,.18,.24,1],shoe=[.07,.07,.08,1],skD=[sk[0]*.86,sk[1]*.78,sk[2]*.74,1];
+  var hairC=o.hair||NG_HAIR[Math.floor((shirt[0]*7+shirt[1]*13+shirt[2]*29)*10)%4];
+  var armL=-pa,armR=pa,legL=pa,legR=-pa,elL=.30+Math.max(0,pa)*.4,elR=.30+Math.max(0,-pa)*.4,knL=Math.max(0,-pa)*.9,knR=Math.max(0,pa)*.9,zL=0,zR=0,bob=Math.abs(Math.sin(phase))*.018,sway=0,headT=0,headY=0,elZR=0,elZL=0,lift2=0;
+  if(pose){var nm=pose.name;
+    armL=armR=legL=legR=0;elL=elR=.12;knL=knR=0;bob=Math.sin(t*2)*.006;
+    if(nm==='wave'){zR=2.55;elZR=Math.sin(t*7)*.55;armR=0;elR=0;headT=.12;headY=0}
+    else if(nm==='leg'){legR=-(.9+.5*Math.abs(Math.sin(t*2.4)));knR=.7*Math.abs(Math.sin(t*2.4));armL=.25;armR=-.25;sway=.04}
+    else if(nm==='hands'){zL=-2.8;zR=2.8;elL=elR=0}
+    else if(nm==='tpose'){zL=-1.5708;zR=1.5708;elL=elR=0}
+    else if(nm==='dance'){var b=Math.sin(t*6);bob=Math.abs(b)*.05;zL=-1.6-b*.7;zR=1.6+b*.7;elL=elR=.2;legL=b*.35;legR=-b*.35;knL=Math.max(0,-b)*.6;knR=Math.max(0,b)*.6;sway=Math.sin(t*3)*.12}
+  }
+  var B=mul(tr(x,h+bob,z),mul(ry(y),rz(sway)));
+  /* legs */
+  [[-.105,legL,knL],[.105,legR,knR]].forEach(function(l){var H=mul(B,mul(tr(l[0],.86,0),rx(l[1])));var K=ngSeg(H,.42,.088,.095,pants);K=mul(K,rx(-l[2]));var A=ngSeg(K,.42,.068,.07,pants);ngE(A,0,-.035,-.065,.062,.04,.125,shoe)});
+  /* pelvis + torso */
+  ngE(B,0,.9,0,.185,.12,.115,pants);
+  ngE(B,0,1.13,0,.215,.29,.125,shirt);ngE(B,0,1.36,0,.285,.065,.10,shirt);
+  ngE(B,0,1.455,0,.052,.07,.052,sk);
+  /* arms */
+  [[-.29,armL,elL,zL,elZL,-1],[.29,armR,elR,zR,elZR,1]].forEach(function(a){var S=mul(B,mul(tr(a[0],1.37,0),mul(rz(a[3]),rx(a[1]))));ngE(S,0,0,0,.075,.075,.075,shirt);var E=ngSeg(S,.27,.058,.058,shirt);E=mul(E,mul(rz(a[4]),rx(-a[2])));var W=ngSeg(E,.25,.046,.046,sk);ngE(W,0,-.02,0,.05,.055,.05,sk)});
+  /* head */
+  var HD=mul(B,mul(tr(0,1.64,0),mul(ry(headY),rx(headT))));
+  if(o.photo){var hm=mul(HD,sc(.155,.18,.165));ngHeadFace(hm,sk,hairC,o.photo)}
+  else ngE(HD,0,0,0,.155,.18,.165,sk);
+  ngE(HD,-.152,-.005,.005,.022,.04,.03,skD);ngE(HD,.152,-.005,.005,.022,.04,.03,skD);
+  if(!o.photo){
+    ngE(HD,0,.035,.025,.168,.165,.168,hairC);if(o.girl)ngE(HD,0,-.09,.10,.15,.20,.07,hairC);
+    ngE(HD,-.062,.028,-.14,.030,.022,.012,[.97,.97,.97,1]);ngE(HD,.062,.028,-.14,.030,.022,.012,[.97,.97,.97,1]);
+    ngE(HD,-.062,.028,-.151,.014,.014,.006,[.08,.05,.03,1]);ngE(HD,.062,.028,-.151,.014,.014,.006,[.08,.05,.03,1]);
+    ngE(HD,-.062,.07,-.138,.036,.007,.01,hairC);ngE(HD,.062,.07,-.138,.036,.007,.01,hairC);
+    ngE(HD,0,-.01,-.16,.02,.03,.025,skD);ngE(HD,0,-.075,-.145,.04,.012,.014,[.55,.2,.2,1])}}
+function ngHeadFace(hm,sk,hair,tex){
+  var p=ng.on&&ng.ready;
+  gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,tex);
+  if(p){var q=ng.prog;gl.uniform1f(q.u_Face,1);gl.uniform3f(q.u_Skin,sk[0],sk[1],sk[2]);gl.uniform3f(q.u_Hair,hair[0],hair[1],hair[2]);draw(ng.hi,hm,[1,1,1,1]);gl.uniform1f(q.u_Face,0)}
+  else{var f=ng.faceProg;if(!f)return;gl.useProgram(f);gl.bindBuffer(gl.ARRAY_BUFFER,ng.hi.b);gl.vertexAttribPointer(0,3,gl.FLOAT,false,24,0);gl.vertexAttribPointer(1,3,gl.FLOAT,false,24,12);gl.enableVertexAttribArray(0);gl.enableVertexAttribArray(1);
+    gl.uniformMatrix4fv(f.mvp,false,mul(mul(proj,viewM),hm));gl.uniformMatrix4fv(f.model,false,hm);gl.uniform1i(f.u_FaceTex,2);gl.uniform3f(f.u_Skin,sk[0],sk[1],sk[2]);gl.uniform3f(f.u_Hair,hair[0],hair[1],hair[2]);gl.drawArrays(gl.TRIANGLES,0,ng.hi.count);gl.useProgram(program)}
+  gl.activeTexture(gl.TEXTURE0)}
+
+/* ---------- organic crocodile (or a loaded OBJ model) ---------- */
+function s6Croc(e,fl){
+  if(!ngOn())return false;var now=Date.now(),yaw=e.yaw||0,M=mul(tr(e.x,0,e.z),ry(yaw)),g=fl?[1,.4,.4,1]:[.22,.38,.17,1],gd=fl?[.9,.3,.3,1]:[.15,.27,.12,1],bl=fl?[1,.6,.6,1]:[.68,.70,.42,1];
+  if(s6Models.croc){var mo=s6Models.croc;draw(mo.mesh,mul(M,mul(ry(S6.objYaw||0),mul(tr(0,mo.lift*5,0),sc(5,5,5)))),g);return true}
+  var open=.04+.05*Math.abs(Math.sin(now/420)),i;
+  ngE(M,0,.30,.15,.50,.27,1.35,g);ngE(M,0,.12,.1,.44,.10,1.2,bl);
+  for(i=0;i<9;i++){var zz=-.9+i*.34;ngE(M,0,.54-Math.abs(i-4)*.01,zz,.13,.07,.12,gd);ngE(M,-.2,.5,zz+.05,.07,.05,.09,gd);ngE(M,.2,.5,zz+.05,.07,.05,.09,gd)}
+  for(i=0;i<8;i++){var tw=Math.sin(now/380+i*.7)*.05*i,k=1-i/9;ngE(M,tw,.26-i*.012,1.45+i*.42,.36*k+.05,.21*k+.03,.34,i%2?g:gd)}
+  ngE(M,0,.30,-1.55,.34,.22,.42,g);ngE(M,0,.30+open*.3,-2.25,.19,.10,.55,g);ngE(M,0,.18-open*.6,-2.2,.16,.055,.5,bl);
+  for(i=0;i<6;i++){var tz=-1.85-i*.17;ball3Ng(M,-.15,.255,tz,.018);ball3Ng(M,.15,.255,tz,.018);ball3Ng(M,-.12,.21-open*.5,tz+.04,.015);ball3Ng(M,.12,.21-open*.5,tz+.04,.015)}
+  ngE(M,-.07,.40+open*.3,-2.76,.03,.02,.03,[.05,.05,.05,1]);ngE(M,.07,.40+open*.3,-2.76,.03,.02,.03,[.05,.05,.05,1]);
+  [-1,1].forEach(function(s){ngE(M,s*.2,.46,-1.6,.10,.085,.11,g);ngE(M,s*.2,.47,-1.66,.062,.062,.062,[.95,.82,.1,1]);ngE(M,s*.2,.47,-1.715,.012,.052,.01,[.05,.05,.02,1])});
+  var w=Math.sin(now/260);[[-1,-.8,0],[1,-.8,Math.PI],[-1,1.0,Math.PI],[1,1.0,0]].forEach(function(l){var sw=Math.sin(now/260+l[2])*.35;ngE(M,l[0]*.52,.12,l[1]+sw*.25,.15,.10,.28,g)});
+  return true}
+function ball3Ng(M,x,y,z,r){ngE(M,x,y,z,r,r,r,[.97,.96,.9,1])}
+/* ---------- OBJ loader ---------- */
+var s6Models={};
+function s6ParseOBJ(txt){
+  var V=[],VN=[],out=[],L=txt.split(/\r?\n/),i,j,mn=[1e9,1e9,1e9],mx=[-1e9,-1e9,-1e9];
+  function idx(s,n){var k=parseInt(s,10);return k<0?n+k:k-1}
+  var tris=[];
+  for(i=0;i<L.length;i++){var ln=L[i].trim();if(!ln||ln[0]==='#')continue;var p=ln.split(/\s+/);
+    if(p[0]==='v'){var v=[+p[1],+p[2],+p[3]];V.push(v);for(j=0;j<3;j++){if(v[j]<mn[j])mn[j]=v[j];if(v[j]>mx[j])mx[j]=v[j]}}
+    else if(p[0]==='vn')VN.push([+p[1],+p[2],+p[3]]);
+    else if(p[0]==='f'){var f=[];for(j=1;j<p.length;j++){var s=p[j].split('/');f.push({v:idx(s[0],V.length),n:s[2]?idx(s[2],VN.length):-1})}for(j=1;j<f.length-1;j++)tris.push([f[0],f[j],f[j+1]])}}
+  if(!tris.length||!V.length)throw new Error('This OBJ has no faces');
+  var cx=(mn[0]+mx[0])/2,cy=mn[1],cz=(mn[2]+mx[2])/2,ext=Math.max(mx[0]-mn[0],mx[1]-mn[1],mx[2]-mn[2])||1,sc1=1/ext;
+  tris.forEach(function(t){var a=V[t[0].v],b=V[t[1].v],c=V[t[2].v],fn=norm(cross([b[0]-a[0],b[1]-a[1],b[2]-a[2]],[c[0]-a[0],c[1]-a[1],c[2]-a[2]]));
+    t.forEach(function(q){var P=V[q.v],N=q.n>=0&&VN[q.n]?VN[q.n]:fn;out.push((P[0]-cx)*sc1,(P[1]-cy)*sc1,(P[2]-cz)*sc1,N[0],N[1],N[2])})});
+  return{mesh:mesh(out),lift:0,tris:tris.length}}
+function s6LoadOBJText(name,txt){var m=s6ParseOBJ(txt);s6Models[name]=m;return m}
+function s6TryAutoModels(){try{fetch('models/crocodile.obj').then(function(r){return r.ok?r.text():null}).then(function(t){if(t&&gl)try{s6LoadOBJText('croc',t)}catch(e){}}).catch(function(){})}catch(e){}}
+
+
+/* ===== SAS Adventure V7.0.6 — part C: photo avatar, Settings UI, Developer Add-ons (Photo Studio) ===== */
+var s6Pose=null,s6Studio={on:false,az:0,dist:3.6,h:1.35,hires:true},s6Pending=null,s6ShotReq=0,s6ShotUrl='';
+function s6IsMe(px,pz){
+  if(Math.abs(px-x)<.011&&Math.abs(pz-z)<.011)return true;
+  try{if(typeof W!=='undefined'&&W&&typeof W.x==='number'&&Math.abs(px-W.x)<.011&&Math.abs(pz-W.z)<.011)return true}catch(e){}
+  return false}
+
+/* ---- face photo -> texture ---- */
+var s6Tex={};
+function s6PhotoInfo(){
+  var p=player();if(!p||!p.photo||!gl)return null;
+  var inf=s6Tex[p.id];
+  if(inf&&inf.src===p.photo)return inf.ready?inf:null;
+  inf=s6Tex[p.id]={src:p.photo,ready:false};
+  var im=new Image();
+  im.onload=function(){try{
+    var c=document.createElement('canvas');c.width=c.height=256;var g=c.getContext('2d');var w=im.width,h=im.height,s=Math.min(w,h);
+    g.drawImage(im,(w-s)/2,(h-s)/2,s,s,0,0,256,256);
+    var d=g.getImageData(0,0,256,256).data;
+    function avg(x0,y0,x1,y1){var r=0,gg=0,b=0,n=0,xx,yy,i;for(yy=y0;yy<y1;yy+=2)for(xx=x0;xx<x1;xx+=2){i=(yy*256+xx)*4;r+=d[i];gg+=d[i+1];b+=d[i+2];n++}return[r/n/255,gg/n/255,b/n/255]}
+    var a=avg(58,138,92,172),b2=avg(164,138,198,172),sk=[(a[0]+b2[0])/2,(a[1]+b2[1])/2,(a[2]+b2[2])/2];
+    var hr=avg(88,10,168,34),lum=.3*hr[0]+.59*hr[1]+.11*hr[2],sl=.3*sk[0]+.59*sk[1]+.11*sk[2];
+    if(lum>.72||Math.abs(lum-sl)<.06)hr=[.13,.09,.06];
+    if(ngInit()||ng.faceProg){
+      var t=gl.createTexture();gl.activeTexture(gl.TEXTURE2);gl.bindTexture(gl.TEXTURE_2D,t);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
+      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,c);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,false);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+      gl.activeTexture(gl.TEXTURE0);
+      inf.tex=t;inf.skin=[sk[0],sk[1],sk[2],1];inf.hair=[hr[0],hr[1],hr[2],1];inf.ready=true}
+  }catch(e){inf.err=String(e)}};
+  im.onerror=function(){inf.err='bad image'};
+  im.src=p.photo;return null}
+
+/* ---- all people: organic bodies in New Graphics, photo head + studio poses ---- */
+var s6P3=person3;
+person3=function(px,pz,shirt,phase,skin,lift,yaw){
+  var me=s6IsMe(px,pz),inf=me?s6PhotoInfo():null,studio=me&&s6Studio.on&&!!s6Pose;
+  if(ngOn()||studio){
+    if(ngInit()){
+      var p=player()||{},o={};
+      if(inf){o.photo=inf.tex;o.hair=inf.hair}
+      o.girl=me?p.gender==='girl':(shirt[0]>.8&&shirt[1]<.35&&shirt[2]>.35&&shirt[2]<.65);
+      if(studio){o.pose=s6Pose;yaw=s6Studio.az+Math.PI;phase=0}
+      ngPerson(px,pz,shirt,phase,inf?inf.skin:skin,lift,yaw,o);return}}
+  s6P3(px,pz,shirt,phase,skin,lift,yaw);
+  if(inf&&ngInit()){ngHeadFace(mul(mul(tr(px,1.58+(lift||0),pz),ry(yaw||0)),sc(.225,.225,.225)),inf.skin,inf.hair,inf.tex)}};
+
+/* ---- studio camera ---- */
+var s6OldLook=look;
+look=function(eye,tar){
+  if(s6Studio.on&&mode==='school'&&Math.abs(eye[1]-3.2)<1e-6&&Math.abs(tar[1]-.8)<1e-6){
+    var px=eye[0],pz=eye[2]-7,a=s6Studio.az,d=s6Studio.dist;
+    return s6RawLook([px+Math.sin(a)*d,s6Studio.h,pz+Math.cos(a)*d],[px,1.0,pz])}
+  return s6OldLook(eye,tar)};
+
+/* ---- init hooks ---- */
+var s6OldInit2=init3d;
+init3d=function(){s6OldInit2();try{if(S6.ng&&!s6Models.croc)s6TryAutoModels()}catch(e){}};
+
+/* ---- photo-capture: render in the same frame, canvas only (no buttons) ---- */
+var s6OldFrame2=drawFrame;
+drawFrame=function(){
+  s6OldFrame2();
+  if(s6ShotReq>0){s6ShotReq--;
+    if(s6ShotReq===0){try{s6ShotUrl=$('world').toDataURL('image/png');s6ShotShow()}catch(e){s6Toast('Could not capture: '+(e.message||e))}
+      s6ShotHi=false;try{resize()}catch(e){}}}};
+function s6Toast(t){sas705Msg(t)}
+function s6Shoot(){
+  if(!gl||mode==='menu'){s6Toast('Open the Photo Studio first.');return}
+  s6ShotHi=!!s6Studio.hires;try{resize()}catch(e){}
+  s6ShotReq=4}
+function s6ShotShow(){
+  var o=document.getElementById('s6ShotView');
+  if(!o){o=document.createElement('div');o.id='s6ShotView';o.style.cssText='position:fixed;inset:0;z-index:120;background:#000c;display:none;align-items:center;justify-content:center;flex-direction:column;gap:10px;padding:14px;color:#fff;text-align:center';
+    o.innerHTML='<div style="font-weight:bold;font-size:20px">📸 In-game render (PNG, no UI)</div><img id="s6ShotImg" alt="render" style="max-width:92vw;max-height:70vh;border:3px solid #fff;border-radius:10px;background:#222;object-fit:contain"><div><a id="s6ShotDl" download="SAS-render.png" style="display:inline-block;background:#1671ce;color:#fff;padding:12px 18px;border-radius:12px;font-weight:bold;text-decoration:none;margin:4px">⬇ Download PNG</a><button type="button" id="s6ShotClose">Close</button></div><div class="small" id="s6ShotInfo"></div>';
+    document.body.appendChild(o);o.querySelector('#s6ShotClose').onclick=function(){o.style.display='none'}}
+  var im=o.querySelector('#s6ShotImg');im.onload=function(){o.querySelector('#s6ShotInfo').textContent=im.naturalWidth+' × '+im.naturalHeight+' px • rendered by the game, not a screenshot'};
+  im.src=s6ShotUrl;o.querySelector('#s6ShotDl').href=s6ShotUrl;o.style.display='flex'}
+
+/* ---- face crop dialog ---- */
+function s6FaceDialog(file,cb){
+  var url=URL.createObjectURL(file),im=new Image();
+  im.onerror=function(){URL.revokeObjectURL(url);s6Toast('Could not read this picture.')};
+  im.onload=function(){
+    var o=document.createElement('div');o.style.cssText='position:fixed;inset:0;z-index:130;background:#000d;display:flex;align-items:center;justify-content:center;padding:10px';
+    o.innerHTML='<div style="background:#10283f;border:2px solid #9ac2de;border-radius:18px;padding:16px;color:#fff;text-align:center;width:min(400px,96vw)"><h2 style="margin:4px 0">📷 Your face in 3D</h2><p class="small" style="margin:4px 0">Drag the picture so your face fills the circle. The game uses only this photo to build your 3D head.</p><canvas id="s6FC" width="300" height="300" style="width:min(300px,80vw);height:auto;aspect-ratio:1;background:#000;border-radius:12px;touch-action:none;cursor:grab"></canvas><p style="margin:6px 0">Zoom <input id="s6FZ" type="range" min="1" max="4" step="0.01" value="1" style="width:60%"></p><button type="button" id="s6FOk">✔ Use this face</button> <button type="button" id="s6FNo">Cancel</button></div>';
+    document.body.appendChild(o);
+    var cv=o.querySelector('#s6FC'),g=cv.getContext('2d'),zm=o.querySelector('#s6FZ'),ox=0,oy=0,drag=null;
+    function paint(dst,S,guide){var z=parseFloat(zm.value),base=Math.max(S/im.width,S/im.height)*z,w=im.width*base,h=im.height*base,k=S/300,x0=(S-w)/2+ox*k,y0=(S-h)/2+oy*k;
+      dst.fillStyle='#777';dst.fillRect(0,0,S,S);dst.drawImage(im,x0,y0,w,h);
+      if(guide){dst.save();dst.fillStyle='#000a';dst.beginPath();dst.rect(0,0,S,S);dst.arc(S/2,S/2,S*.45,0,7,true);dst.fill('evenodd');dst.strokeStyle='#fff';dst.lineWidth=3;dst.beginPath();dst.arc(S/2,S/2,S*.45,0,7);dst.stroke();dst.restore()}}
+    function redo(){paint(g,300,true)}
+    redo();zm.oninput=redo;
+    cv.onpointerdown=function(e){drag={x:e.clientX,y:e.clientY,ox:ox,oy:oy};try{cv.setPointerCapture(e.pointerId)}catch(_){}};
+    cv.onpointermove=function(e){if(!drag)return;var r=cv.getBoundingClientRect(),f=300/r.width;ox=drag.ox+(e.clientX-drag.x)*f;oy=drag.oy+(e.clientY-drag.y)*f;redo()};
+    cv.onpointerup=cv.onpointercancel=function(){drag=null};
+    function close(){URL.revokeObjectURL(url);if(o.parentNode)o.parentNode.removeChild(o)}
+    o.querySelector('#s6FNo').onclick=close;
+    o.querySelector('#s6FOk').onclick=function(){var c=document.createElement('canvas');c.width=c.height=256;paint(c.getContext('2d'),256,false);var u=c.toDataURL('image/jpeg',.9);close();cb(u)}};
+  im.src=url}
+function s6Shrink(src,cb){var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=c.height=256;var g=c.getContext('2d'),s=Math.min(im.width,im.height);g.drawImage(im,(im.width-s)/2,(im.height-s)*.35,s,s,0,0,256,256);cb(c.toDataURL('image/jpeg',.9))};im.onerror=function(){cb(src)};im.src=src}
+
+/* create-player form: use the crop dialog; final student gets the small face image */
+(function(){
+  var f=$('photo');
+  if(f){f.addEventListener('change',function(){s6Pending=null;var file=f.files&&f.files[0];if(!file)return;
+      s6FaceDialog(file,function(u){s6Pending=u;var n=$('s6FormNote');if(n)n.textContent='✔ Face photo ready — your 3D student will wear your face.'})});
+    var note=document.createElement('p');note.id='s6FormNote';note.className='small';note.textContent='Upload a photo of yourself: the game builds a 3D student from it (free, runs in your browser, nothing is uploaded).';
+    var row=f.parentNode&&f.parentNode.parentNode;if(row&&row.nextSibling)row.parentNode.insertBefore(note,row.nextSibling)}
+  var sm=document.querySelector('#form p.small');if(sm&&/photo appears/.test(sm.textContent))sm.style.display='none'})();
+var s6OldFinish=finish;
+finish=function(p){
+  if(s6Pending){p.photo=s6Pending;s6Pending=null;s6OldFinish(p);return}
+  if(p.photo&&p.photo.length>120000){s6Shrink(p.photo,function(u){p.photo=u;s6OldFinish(p)});return}
+  s6OldFinish(p)};
+
+/* customize player: upload / remove photo */
+var s6OldMC=v213MakeCustomize;
+v213MakeCustomize=function(){
+  var sh=s6OldMC();
+  if(!sh.querySelector('#s6CustFace')){
+    var d=document.createElement('div');d.id='s6CustFace';d.style.cssText='margin:10px 0;padding:10px;border:1px dashed #9ac2de;border-radius:12px';
+    d.innerHTML='<b>📷 Put yourself in the game</b><br><small>Upload a photo of your face. The game turns it into your 3D head with a body and animations.</small><br><input type="file" id="s6CustFile" accept="image/*"> <button type="button" id="s6CustDel">Remove photo</button><div id="s6CustMsg" class="small"></div>';
+    var cl=sh.querySelector('#customizeClose');sh.insertBefore(d,cl);
+    d.querySelector('#s6CustFile').addEventListener('change',function(e){var file=e.target.files&&e.target.files[0];if(!file)return;
+      s6FaceDialog(file,function(u){var p=player();if(!p)return;p.photo=u;save();d.querySelector('#s6CustMsg').textContent='✔ Saved — look at the 3D player behind this panel.';sas705Msg('Your face is now on your 3D player.')});e.target.value=''});
+    d.querySelector('#s6CustDel').onclick=function(){var p=player();if(p){delete p.photo;save();d.querySelector('#s6CustMsg').textContent='Photo removed.'}}}
+  return sh};
+
+/* ---------------- Settings: voices + New Graphics (closed section) ---------------- */
+(function(){
+  var panel=document.querySelector('.settingsPanel');if(!panel||document.getElementById('s6Settings'))return;
+  var done=panel.querySelector('[data-a="settingsClose"]');
+  var d=document.createElement('div');d.id='s6Settings';
+  d.innerHTML='<style>#s6Settings details{margin:10px 0;border:2px solid #4b84b8;border-radius:12px;padding:8px 12px;background:#0b2036}#s6Settings summary{cursor:pointer;font-weight:bold;font-size:19px}#s6Settings label{display:block;margin:6px 0}#s6Settings select,#s6Settings input[type=file]{max-width:100%}</style>'+
+  '<details id="s6VoiceBox"><summary>🌐 Voice fallback (when your device has no Arabic / English voice)</summary>'+
+  '<label>Voice source <select id="s6VMode"><option value="auto">Automatic — system voice first, online voice if missing</option><option value="system">System voice only</option><option value="online">Online voice only</option></select></label>'+
+  '<label>Teacher voice <select id="s6VGender"><option value="female">Female</option><option value="male">Male</option></select></label>'+
+  '<button type="button" id="s6VTestAr">🔊 Test Arabic</button> <button type="button" id="s6VTestEn">🔊 Test English</button>'+
+  '<p class="small" id="s6VNote">Online voices need internet and use free public text-to-speech services (StreamElements / Google Translate). They are used only when the system voice is missing or you choose them.</p></details>'+
+  '<details id="s6GfxBox"><summary>🎮 The New Graphics (Beta)</summary>'+
+  '<p class="small">A new look: realistic lighting, soft shadows, sky and clouds, rounded edges, organic people with faces and a crocodile with a head. Closed by default because it needs a stronger device.</p>'+
+  '<label><input type="checkbox" id="s6NgOn"> Turn on The New Graphics (Beta)</label>'+
+  '<label>Quality <select id="s6NgQ"><option value="medium">Medium (no shadows)</option><option value="high">High</option><option value="ultra">Ultra</option></select></label>'+
+  '<label><input type="checkbox" id="s6NgShadow" checked> Real-time shadows</label>'+
+  '<button type="button" id="s6NgReload">Apply WebGL 2 + anti-aliasing (reloads the page)</button>'+
+  '<p class="small" id="s6NgInfo"></p>'+
+  '<label>Optional 3D model: crocodile .obj <input type="file" id="s6Obj" accept=".obj"></label>'+
+  '<p class="small">Honest note: this is a big visual upgrade inside one HTML file, not GTA 5. For real models, load your own free .obj file here (or put <b>models/crocodile.obj</b> next to the game).</p></details>';
+  panel.insertBefore(d,done||null);
+  function $$(i){return document.getElementById(i)}
+  $$('s6VMode').value=S6.voiceMode==='system'?'system':S6.voiceMode;$$('s6VGender').value=S6.gender;
+  $$('s6VMode').onchange=function(){S6.voiceMode=this.value;s6Save()};
+  $$('s6VGender').onchange=function(){S6.gender=this.value;s6Save()};
+  function test(l,t){S6.voiceMode=$$('s6VMode').value;S6.gender=$$('s6VGender').value;s6Save();s5Speak(t,l,null,function(){$$('s6VNote').textContent='⚠ No voice could play. Check the internet or choose another source.'})}
+  $$('s6VTestAr').onclick=function(){test('ar-EG','مرحبًا! أنا معلمك في مدرسة إس إيه إس.')};
+  $$('s6VTestEn').onclick=function(){test('en-US','Hello! I am your teacher at SAS school.')};
+  $$('s6NgOn').checked=!!S6.ng;$$('s6NgQ').value=S6.ngQ||'high';$$('s6NgShadow').checked=S6.shadows!==false;
+  function info(){$$('s6NgInfo').textContent=(S6.ng?'New Graphics: ON':'New Graphics: OFF')+(ng.gl2?' • WebGL 2 + MSAA active':' • WebGL 1 mode')+(ng.err?' • '+ng.err:'')}
+  $$('s6NgOn').onchange=function(){S6.ng=this.checked;s6Save();if(gl){var ok=ngApply();if(ok===false){this.checked=false;S6.ng=false;s6Save()}}info()};
+  $$('s6NgQ').onchange=function(){S6.ngQ=this.value;s6Save();try{resize()}catch(e){}};
+  $$('s6NgShadow').onchange=function(){S6.shadows=this.checked;s6Save()};
+  $$('s6NgReload').onclick=function(){S6.ng=true;$$('s6NgOn').checked=true;s6Save();location.reload()};
+  $$('s6Obj').onchange=function(e){var f=e.target.files&&e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{if(!gl)init3d();var m=s6LoadOBJText('croc',String(r.result));$$('s6NgInfo').textContent='✔ Model loaded: '+m.tris+' triangles. It replaces the crocodile in New Graphics.'}catch(err){$$('s6NgInfo').textContent='⚠ '+(err.message||err)}};r.readAsText(f)};
+  info()})();
+
+/* ---------------- Developer Mode add-ons ---------------- */
+function s6DevOn(){try{return localStorage.getItem('sas_school_developer_mode')==='1'}catch(e){return false}}
+function s6AddonBuild(){
+  var b=document.getElementById('s6AddonBtn');if(b)return b;
+  b=document.createElement('button');b.id='s6AddonBtn';b.type='button';b.textContent='🧩 Add-ons';
+  b.style.cssText='position:fixed;left:8px;top:46%;z-index:13;display:none;min-height:42px;padding:8px 12px';document.body.appendChild(b);
+  var p=document.createElement('div');p.id='s6AddonPanel';
+  p.style.cssText='position:fixed;left:8px;top:calc(46% + 48px);z-index:13;display:none;width:min(300px,86vw);max-height:46vh;overflow:auto;background:#0b2036ee;border:2px solid #9ac2de;border-radius:14px;padding:10px;color:#fff;font-size:15px';
+  p.innerHTML='<b>🧩 Developer Add-ons</b><br><small>Visible only while Developer Mode is on.</small><div style="margin:6px 0"><button type="button" data-s6="studio">🎬 Open Photo Studio</button></div>'+
+  '<div><b>Pose</b><br><button type="button" data-s6p="wave">✋ Raise hand (look at camera)</button> <button type="button" data-s6p="leg">🦵 Move leg</button> <button type="button" data-s6p="hands">🙌 Hands up</button> <button type="button" data-s6p="tpose">🧍 T-pose</button> <button type="button" data-s6p="dance">💃 Dance</button> <button type="button" data-s6p="none">↺ Normal</button></div>'+
+  '<div style="margin:6px 0"><label>Camera angle <input type="range" id="s6Az" min="-180" max="180" value="0" style="width:100%"></label><label>Distance <input type="range" id="s6Dist" min="2" max="7" step=".1" value="3.6" style="width:100%"></label><label>Height <input type="range" id="s6Hgt" min=".5" max="2.4" step=".05" value="1.35" style="width:100%"></label><label><input type="checkbox" id="s6Hires" checked> High-resolution render</label></div>'+
+  '<button type="button" data-s6="shoot">📸 Take picture (PNG)</button> <button type="button" data-s6="close">Close studio</button>';
+  document.body.appendChild(p);
+  b.onclick=function(){p.style.display=p.style.display==='block'?'none':'block'};
+  p.addEventListener('click',function(e){var t=e.target;if(!t||!t.getAttribute)return;var k=t.getAttribute('data-s6'),ps=t.getAttribute('data-s6p');
+    if(k==='studio')s6OpenStudio();
+    else if(k==='shoot')s6Shoot();
+    else if(k==='close')s6CloseStudio();
+    else if(ps){if(!s6Studio.on&&!s6OpenStudio())return;s6Pose={name:ps==='none'?'idle':ps,t0:Date.now()};
+      sas705Msg(ps==='none'?'Normal pose.':'Pose: '+t.textContent)}});
+  p.querySelector('#s6Az').oninput=function(){s6Studio.az=this.value*Math.PI/180};
+  p.querySelector('#s6Dist').oninput=function(){s6Studio.dist=parseFloat(this.value)};
+  p.querySelector('#s6Hgt').oninput=function(){s6Studio.h=parseFloat(this.value)};
+  p.querySelector('#s6Hires').onchange=function(){s6Studio.hires=this.checked};
+  return b}
+function s6OpenStudio(){
+  if(!player()){sas705Msg('Create a student first.');return false}
+  if(mode==='menu'||!gl||(mode!=='school')){try{window.SAS7_GAME.preview()}catch(e){}}
+  if(mode!=='school'){sas705Msg('Photo Studio works in the school scene.');return false}
+  s6Studio.on=true;if(!s6Pose)s6Pose={name:'wave',t0:Date.now()};
+  try{var h=$('hud');if(h&&!/Photo Studio/.test(h.textContent))h.innerHTML='🎬 PHOTO STUDIO'}catch(e){}
+  sas705Msg('Photo Studio: pick a pose, turn the camera, then press Take picture.');return true}
+function s6CloseStudio(){s6Studio.on=false;s6Pose=null;sas705Msg('Studio closed.')}
+setInterval(function(){try{var on=s6DevOn(),b=s6AddonBuild();b.style.display=on?'block':'none';if(!on){var p=document.getElementById('s6AddonPanel');if(p)p.style.display='none';if(s6Studio.on)s6CloseStudio()}}catch(e){}},500);
+
+/* debug hooks for tests */
+window.SAS706_DEBUG={S6:S6,ng:ng,ngApply:ngApply,ngInit:ngInit,shoot:s6Shoot,openStudio:s6OpenStudio,pose:function(n){s6Pose=n?{name:n,t0:Date.now()}:null},studio:s6Studio,shot:function(){return s6ShotUrl},
+  enterSub:function(L){subEnter(L)},loadObj:function(t){return s6LoadOBJText('croc',t)},speak:function(t,l,a,b){return s5Speak(t,l,a,b)},state:function(){return{mode:mode,room:room,hl:historyLesson}},setMode:function(m,r){mode=m;room=r},act:function(a){action(a)},tex:s6Tex,provs:s6Provs,w5:function(id){w5Start(id)}};
+
+
 window.SAS7_GAME={debugState:function(){return{mode:String(mode||'menu'),room:String(room||''),x:Number(x)||0,z:Number(z)||0,players:data.players.length,webgl:!!gl}},profile:function(){var p=player();if(!p)return null;var sx=Number(x)||0,sz=Number(z)||0,onlineScene=mode==='two'?(['school','sky','fall','helicopter'].indexOf(p1Scene)>=0?p1Scene:'school'):(mode==='school'?'school':String(mode||'school')),onlineRoom=mode==='two'?p1Room:room;if(mode==='soccer'&&miniPlayers&&miniPlayers.length){var mp=miniPlayers[activeMiniPlayer||0]||miniPlayers[0];sx=Number(mp.x)||0;sz=Number(mp.z)||0}return{id:String(p.id||''),name:String(p.name||'Student').slice(0,24),className:String(p.className||'10A'),gender:p.gender==='girl'?'girl':'boy',shirtColor:/^#[0-9a-f]{6}$/i.test(p.shirtColor||'')?p.shirtColor:(p.gender==='girl'?'#e936b2':'#17191d'),x:sx,z:sz,room:String(onlineRoom||'class'),scene:onlineScene,walk:Number(walk)||0,moving:Date.now()<sas7MovingUntil,facing:sas7Facing,lift:onlineScene==='sky'?(mode==='two'?Number(altitude1)||2:Number(altitude)||2):onlineScene==='fall'?3:mode==='run'&&jumpFrames>0?.7:0,action:Date.now()<sas7ActionUntil?sas7Action:'',actionUntil:sas7ActionUntil,actionSeq:sas7ActionSeq}},applyProfile:function(v){var p=player();if(!p||!v)return;p.name=String(v.name||p.name).trim().slice(0,24)||p.name;p.gender=v.gender==='girl'?'girl':'boy';if(/^#[0-9a-f]{6}$/i.test(v.shirtColor||''))p.shirtColor=v.shirtColor;if(/^10[ABCDEF]$/.test(v.className||''))p.className=v.className;save();},createOnlineProfile:function(v){if(player())return;v=v||{};var c=/^10[ABCDEF]$/.test(v.className||'')?v.className:'10A',p={id:String(Date.now())+String(Math.random()).slice(2),name:String(v.name||'Student').trim().slice(0,24)||'Student',gender:v.gender==='girl'?'girl':'boy',shirtColor:/^#[0-9a-f]{6}$/i.test(v.shirtColor||'')?v.shirtColor:(v.gender==='girl'?'#e936b2':'#17191d'),className:c,x:0,z:3};data.players.push(p);data.active=p.id;save();},noteAction:function(a){var safe=['attack','p1Attack','p2Attack','leaderAttack','p1LeaderAttack','p2LeaderAttack','leaderKick','spear','p1Spear','p2Spear','spearAttack','learnMagic','eatFood','kick','kick2','shot','jump','helicopterJump','skydive1','skydive2','land','land1','land2','forage','foricte'];if(sas7OnlineActive&&safe.indexOf(a)>=0){sas7Action=a;sas7ActionUntil=Date.now()+850;sas7ActionSeq++}},setOnline:function(v){sas7OnlineActive=!!v;if(!v){sas7RemotePlayers=[];var w=$('sasOnlineTags');if(w)w.innerHTML='';sas7TagNodes=Object.create(null)}},setPeers:function(list){sas7RemotePlayers=Array.isArray(list)?list.slice(0,40):[];var h=$('sasOnlinePeerHud');if(!h){h=document.createElement('div');h.id='sasOnlinePeerHud';h.className='sasOnlinePeerHud';$('game').appendChild(h)}h.textContent=sas7RemotePlayers.length?'ONLINE • '+(sas7RemotePlayers.length+1)+' players':'';h.style.display=sas7OnlineActive&&sas7RemotePlayers.length?'block':'none'},preview:function(){if(!player())return false;try{if(!gl)init3d();mode='school';room='class';screen('game');$('hud').innerHTML='ONLINE PLAYER PREVIEW';$('pad1').className='pad hide';$('pad2').className='pad right hide';$('message').textContent='Your student is shown in the live 3D classroom preview.';stopMusic();cancelAnimationFrame(raf);raf=requestAnimationFrame(drawFrame);return true}catch(e){$('errorText').textContent=e.message||String(e);$('error').className='error on';return false}},startGame:function(){startNormal();setTimeout(function(){var h=$('hud');if(h&&!$('sasOnlineDisconnectButton')){var b=document.createElement('button');b.id='sasOnlineDisconnectButton';b.type='button';b.textContent='Disconnect Online';b.onclick=function(){if(window.SAS7_onlineClose)window.SAS7_onlineClose();if(b.parentNode)b.parentNode.removeChild(b)};h.appendChild(b)}},0)},returnHome:function(){try{cancelAnimationFrame(raf);raf=0}catch(e){}home()},newGame:function(){newGame()}};
 
 })();
